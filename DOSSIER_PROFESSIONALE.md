@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 67 completata, prossima domanda 68.
+**Stato:** intervista in corso; domanda 68 completata, prossima domanda 69.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -173,6 +173,15 @@ Valutazione provvisoria:
 - Esperienza pratica nella progettazione di applicativi Access, tabelle, relazioni, maschere e VBA.
 - Ha lavorato su dati strutturati, anagrafiche, codifiche e processi gestionali.
 - Non attribuire amministrazione SQL Server o attività di migrazione server svolte autonomamente.
+
+## Verifica delle anomalie nelle estrazioni – domanda 68
+Quando un collega segnalava dati mancanti o risultati anomali dopo un'estrazione, l'utente svolgeva verifiche per individuare l'origine del problema:
+- controllava le query SQL per verificare che l'errore non dipendesse dalla query preparata;
+- controllava le tabelle di origine;
+- confrontava i risultati con i dati presenti nel gestionale;
+- si confrontava con il collega richiedente per verificare se la causa potesse essere nella richiesta, in una configurazione errata oppure in dati non inseriti o mancanti a monte da parte del laboratorio.
+
+**Valutazione prudente:** esperienza concreta di troubleshooting delle anomalie nei dati e nelle estrazioni, con verifica della query, delle fonti e del contesto operativo insieme al richiedente. Non attribuire responsabilità autonoma di governance o controllo sistematico della qualità dei dati: l'attività descritta era attivata da segnalazioni specifiche.
 
 ## Estrazioni dati e gestione delle anomalie – domanda 67
 - Le estrazioni richieste venivano normalmente eseguite per ottenere dati lavorabili internamente o da fornire al cliente; l'attività ordinaria si limitava al recupero delle informazioni richieste.
@@ -349,6 +358,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 65 | Gestione delle modifiche | Esegue sempre una copia di sicurezza; valuta fattibilità, impatto e proporzionalità tra tempo di sviluppo e beneficio. Se la richiesta è sproporzionata propone alternative. Testa sempre su una copia/ambiente di test. |
 | 66 | Rilascio in produzione | Promuove a produzione la stessa versione già testata; conserva la precedente versione di produzione in una cartella storico. Prima del rilascio completa i test descritti in precedenza. |
 | 67 | Estrazioni dati e anomalie | Le estrazioni servivano a fornire dati lavorabili ai colleghi o informazioni ai clienti. Si limitava normalmente al recupero richiesto; se il collega rilevava dati mancanti o anomalie dopo la consegna, partiva un'indagine sulle cause. |
+| 68 | Verifica delle anomalie | Controllava query SQL, tabelle di origine e coerenza con il gestionale; si confrontava con il richiedente per verificare possibili errori nella richiesta, configurazioni errate o dati mancanti a monte dal laboratorio. |
 | 67 | Estrazioni e anomalie dati | Le estrazioni erano normalmente finalizzate a fornire dati lavorabili o destinati al cliente. Se dopo la consegna venivano segnalati dati mancanti o anomali, partiva un'indagine per individuarne la causa. |
 
 ---
@@ -367,4 +377,4 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 6. Prima di iniziare la ricerca di offerte, completare e validare l’intervista, analizzare il CV e concordare la scheda professionale.
 7. Riutilizzare il dossier per CV, lettere, LinkedIn, colloqui e selezione delle offerte, adattando il linguaggio al ruolo senza alterare i fatti.
 
-**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 67.**
+**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 68.**
