@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 73 completata, prossima domanda 74.
+**Stato:** intervista in corso; domanda 74 completata, prossima domanda 75.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -93,13 +93,16 @@ iva progressivamente la conoscenza.
 
 ## 2. Gestione codifiche cliente/analiti – Excel VBA e SQL
 - Contesto: un cliente forniva codifiche basate sulle descrizioni delle codifiche interne dei singoli analiti.
-- Soluzione: applicativo collegato a un foglio Excel/VBA con centinaia di codifiche cliente e al gestionale SQL.
-- Le codifiche erano registrate in un database Excel e caricate nel database del gestionale tramite SQL.
-- Il gestionale leggeva notifiche email di mancata codifica, le archiviava in un registro, verificava se fossero già state richieste o implementate e rispondeva in base all’esito.
-- Se una codifica era presente, il processo restituiva esito positivo; se mancava, veniva avviata la richiesta al cliente e la successiva implementazione. In caso di codifiche differenti per lo stesso componente, veniva svolta un’analisi per individuare quella corretta.
+- Durante i controlli l'utente ha individuato centinaia di codifiche duplicate o incoerenti: la stessa codifica risultava associata ad analisi o composti differenti.
+- Tra le cause individuate o ricondotte al problema: trasferimenti e implementazioni effettuati in passato e codifiche errate fornite dal cliente.
+- La criticità ha portato alla realizzazione di un gestionale in Excel/VBA dedicato all'implementazione e al controllo delle codifiche.
+- L'applicativo era collegato a un foglio/database Excel con centinaia di codifiche cliente e al gestionale SQL.
+- Le codifiche erano registrate in Excel e caricate nel database del gestionale tramite SQL.
+- Il gestionale leggeva notifiche email di mancata codifica, le archiviava in un registro, verificava se fossero già state richieste o implementate e rispondeva in base all'esito.
+- Se una codifica era presente, il processo restituiva esito positivo; se mancava, veniva avviata la richiesta al cliente e la successiva implementazione. In caso di codifiche differenti per lo stesso componente, veniva svolta un'analisi per individuare quella corretta.
 - Prima il processo era manuale o non gestito.
-- Competenze trasferibili: mapping codifiche, data quality, data management, workflow automation, integrazione applicativa e analisi di processo.
-- Da approfondire: architettura tecnica precisa, grado di autonomia nelle query e responsabilità di ciascun passaggio.
+- Competenze trasferibili: individuazione di anomalie e duplicati, analisi delle cause, mapping codifiche, controllo e gestione dati, workflow automation, integrazione applicativa e analisi di processo.
+- Da approfondire: architettura tecnica precisa, grado di autonomia nelle query, responsabilità di ciascun passaggio e risultati quantitativi del gestionale.
 
 ## 3. Automazione etichette per controlli strumentali
 - Problema: gli operatori scrivevano manualmente ogni giorno le etichette delle provette per i controlli strumentali.
@@ -197,6 +200,13 @@ Per verificare i risultati delle query, l'utente adottava un metodo personale ba
 Quando individuava duplicati o anomalie in Excel, l'utente non si limitava a segnalarli: cercava, nei limiti delle proprie conoscenze, di capire da dove provenisse il problema.
 
 **Valutazione prudente:** approccio pratico di analisi e troubleshooting dei dati, con tentativo di risalire all'origine dell'anomalia. Non sono ancora stati specificati esempi concreti delle cause individuate né l'eventuale uso di metodi strutturati di analisi delle cause radice; non attribuire quindi competenze formali di Data Quality o root cause analysis.
+
+## Individuazione di codifiche duplicate e sviluppo di uno strumento di controllo – domanda 74
+Nel contesto della gestione delle codifiche Eni, l'utente ha individuato centinaia di codifiche duplicate o incoerenti: la stessa codifica risultava associata ad analisi o composti differenti. Ha ricondotto il problema a trasferimenti e implementazioni precedenti e, in alcuni casi, a codifiche errate fornite dal cliente.
+
+Questa criticità ha portato alla realizzazione di un gestionale in Excel/VBA per supportare l'implementazione e il controllo delle codifiche.
+
+**Valutazione prudente:** esperienza concreta di individuazione di anomalie su dati anagrafici/codifiche, analisi delle possibili origini e sviluppo di uno strumento operativo per gestire e controllare il processo. È un esempio significativo di passaggio dalla rilevazione di un problema alla realizzazione di una soluzione. Non sono ancora quantificati il tempo risparmiato, la riduzione degli errori o il grado di copertura dei controlli effettuati dall'applicativo.
 
 ## Costruzione e riutilizzo delle query SQL – domanda 71
 L'utente utilizzava entrambe le modalità, scegliendo in base alla complessità dell'operazione:
@@ -411,6 +421,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 71 | Costruzione e riutilizzo delle query SQL | Utilizzava sia query esistenti da adattare sia query costruite da zero. Individuava tabelle e campi comuni per gli eventuali JOIN, costruiva la query e salvava quelle utili per riutilizzarle in lavori successivi e velocizzare il lavoro. |
 | 72 | Verifica dei risultati delle query e dei JOIN | Esportava i risultati in Excel e svolgeva una pulizia dei dati, controllando eventuali duplicati con formattazione condizionale e conteggi. |
 | 73 | Ricerca delle cause di duplicati e anomalie | Oltre a segnalare le anomalie, cercava, nei limiti delle proprie conoscenze, di capire da dove provenisse il problema. |
+| 74 | Codifiche duplicate e origine delle anomalie | Nel contesto Eni ha individuato centinaia di codifiche duplicate/incoerenti, con la stessa codifica associata ad analisi o composti diversi; le cause comprendevano trasferimenti o implementazioni passate e codifiche errate ricevute dal cliente. Da questa criticità ha sviluppato un gestionale Excel/VBA per implementazione e controllo codifiche. |
 | 67 | Estrazioni e anomalie dati | Le estrazioni erano normalmente finalizzate a fornire dati lavorabili o destinati al cliente. Se dopo la consegna venivano segnalati dati mancanti o anomali, partiva un'indagine per individuarne la causa. |
 
 ---
@@ -429,4 +440,4 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 6. Prima di iniziare la ricerca di offerte, completare e validare l’intervista, analizzare il CV e concordare la scheda professionale.
 7. Riutilizzare il dossier per CV, lettere, LinkedIn, colloqui e selezione delle offerte, adattando il linguaggio al ruolo senza alterare i fatti.
 
-**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 73.**
+**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 74.**
