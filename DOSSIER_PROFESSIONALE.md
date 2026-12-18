@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 74 completata, prossima domanda 75.
+**Stato:** intervista in corso; domanda 75 completata, prossima domanda 76.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -96,6 +96,10 @@ iva progressivamente la conoscenza.
 - Durante i controlli l'utente ha individuato centinaia di codifiche duplicate o incoerenti: la stessa codifica risultava associata ad analisi o composti differenti.
 - Tra le cause individuate o ricondotte al problema: trasferimenti e implementazioni effettuati in passato e codifiche errate fornite dal cliente.
 - La criticità ha portato alla realizzazione di un gestionale in Excel/VBA dedicato all'implementazione e al controllo delle codifiche.
+- L'applicativo interrogava il database del gestionale e restituiva i risultati in Excel.
+- Prima di una nuova implementazione controllava se esistesse già la combinazione codifica Eni + codifica interna: in caso positivo generava un alert e richiedeva una verifica manuale; in caso negativo procedeva con l'implementazione.
+- Registrava in Excel la codifica implementata, la data e l'operatore.
+- In caso di errore Eni per mancata codifica, verificava automaticamente se nel sistema interno fosse presente la codifica associata al parametro corretto.
 - L'applicativo era collegato a un foglio/database Excel con centinaia di codifiche cliente e al gestionale SQL.
 - Le codifiche erano registrate in Excel e caricate nel database del gestionale tramite SQL.
 - Il gestionale leggeva notifiche email di mancata codifica, le archiviava in un registro, verificava se fossero già state richieste o implementate e rispondeva in base all'esito.
@@ -207,6 +211,21 @@ Nel contesto della gestione delle codifiche Eni, l'utente ha individuato centina
 Questa criticità ha portato alla realizzazione di un gestionale in Excel/VBA per supportare l'implementazione e il controllo delle codifiche.
 
 **Valutazione prudente:** esperienza concreta di individuazione di anomalie su dati anagrafici/codifiche, analisi delle possibili origini e sviluppo di uno strumento operativo per gestire e controllare il processo. È un esempio significativo di passaggio dalla rilevazione di un problema alla realizzazione di una soluzione. Non sono ancora quantificati il tempo risparmiato, la riduzione degli errori o il grado di copertura dei controlli effettuati dall'applicativo.
+
+## Controlli automatici e tracciabilità nel gestionale codifiche – domanda 75
+Il gestionale Excel/VBA interrogava il database del gestionale aziendale e restituiva i risultati in Excel. L'utente ha descritto due flussi principali:
+
+1. **Inserimento di una nuova codifica**
+   - Prima dell'implementazione verificava se la combinazione tra codifica Eni e codifica interna fosse già presente.
+   - Se la combinazione esisteva, il programma generava un alert; il motivo della corrispondenza veniva poi verificato manualmente.
+   - Se la combinazione non esisteva, il programma procedeva con l'implementazione.
+   - L'operazione veniva registrata in Excel, indicando codifica, data e operatore.
+
+2. **Gestione delle segnalazioni di mancata codifica da parte del sistema Eni**
+   - In presenza di un errore di mancata codifica, il programma verificava automaticamente se nel sistema interno esistesse la codifica per il parametro corretto.
+   - I risultati dell'interrogazione venivano riportati in Excel per agevolare la verifica.
+
+**Valutazione prudente:** esperienza concreta nell'automazione di controlli di coerenza tra codifiche esterne e interne, nell'interrogazione di un database tramite un applicativo Excel/VBA e nella tracciabilità delle implementazioni tramite registrazione di data e operatore. Il processo combinava controlli automatici e verifica manuale dei casi segnalati. Il codice e/o la guida dell'applicativo sono da esaminare per ricostruire nel dettaglio query, regole, controlli aggiuntivi e responsabilità tecniche effettive.
 
 ## Costruzione e riutilizzo delle query SQL – domanda 71
 L'utente utilizzava entrambe le modalità, scegliendo in base alla complessità dell'operazione:
@@ -422,6 +441,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 72 | Verifica dei risultati delle query e dei JOIN | Esportava i risultati in Excel e svolgeva una pulizia dei dati, controllando eventuali duplicati con formattazione condizionale e conteggi. |
 | 73 | Ricerca delle cause di duplicati e anomalie | Oltre a segnalare le anomalie, cercava, nei limiti delle proprie conoscenze, di capire da dove provenisse il problema. |
 | 74 | Codifiche duplicate e origine delle anomalie | Nel contesto Eni ha individuato centinaia di codifiche duplicate/incoerenti, con la stessa codifica associata ad analisi o composti diversi; le cause comprendevano trasferimenti o implementazioni passate e codifiche errate ricevute dal cliente. Da questa criticità ha sviluppato un gestionale Excel/VBA per implementazione e controllo codifiche. |
+| 75 | Controlli automatici e tracciabilità del gestionale codifiche | Excel/VBA interrogava il database; verificava la combinazione codifica Eni + codifica interna prima dell'inserimento, generava un alert per le combinazioni già presenti e procedeva se nuove, registrando codifica, data e operatore. In caso di mancata codifica Eni verificava la presenza della codifica interna per il parametro corretto. |
 | 67 | Estrazioni e anomalie dati | Le estrazioni erano normalmente finalizzate a fornire dati lavorabili o destinati al cliente. Se dopo la consegna venivano segnalati dati mancanti o anomali, partiva un'indagine per individuarne la causa. |
 
 ---
@@ -440,4 +460,4 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 6. Prima di iniziare la ricerca di offerte, completare e validare l’intervista, analizzare il CV e concordare la scheda professionale.
 7. Riutilizzare il dossier per CV, lettere, LinkedIn, colloqui e selezione delle offerte, adattando il linguaggio al ruolo senza alterare i fatti.
 
-**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 74.**
+**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 75.**
