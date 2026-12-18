@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 78 completata, prossima domanda 79. Manuale tecnico e file Excel/VBA del gestionale ricevuti e analizzati staticamente; contributo personale dichiarato nella domanda 76.
+**Stato:** intervista in corso; domanda 79 completata, prossima domanda 80. Manuale tecnico e file Excel/VBA del gestionale ricevuti e analizzati staticamente; contributo personale dichiarato nella domanda 76.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -141,6 +141,7 @@ iva progressivamente la conoscenza.
 # PARTE 4 – Metodo di lavoro e uso dell’intelligenza artificiale
 
 ## Metodo dichiarato
+- Per gli applicativi destinati ai colleghi, raccoglieva direttamente le loro esigenze operative e le traduceva in prodotti informatici concreti, progettati intorno alle necessità degli utilizzatori. L'obiettivo dichiarato era la massima facilità d'uso (domanda 79).
 - Parte dalla descrizione del problema e del risultato desiderato, spesso con esempi e immagini.
 - Chiede all’IA di proporre esempi e alternative; da lì avvia la progettazione.
 - Preferisce definire i dettagli tramite un’intervista punto per punto.
@@ -153,6 +154,11 @@ iva progressivamente la conoscenza.
 - Se conosce il codice e ha tempo, lo legge e prova ad analizzare il problema; altrimenti descrive il problema con precisione, screenshot ed esempi e collabora alla diagnosi con l’IA.
 - Non accetta passivamente il primo output.
 - Riconosce di non poter valutare autonomamente ogni aspetto di qualità, sicurezza e architettura del codice.
+
+## Raccolta dei requisiti e progettazione orientata agli utenti – domanda 79
+**Risposta dell'interessato:** raccoglieva tutte le esigenze dei colleghi e cercava di trasformarle in un prodotto concreto, cucito intorno alle loro necessità e con l'obiettivo di essere «100% user friendly». Non progettava soltanto in base alla propria esperienza.
+
+**Valore professionale:** ascolto degli utilizzatori, raccolta dei requisiti funzionali, traduzione delle esigenze operative in soluzioni applicative e orientamento all'usabilità. La piena facilità d'uso è un obiettivo dichiarato, non un risultato misurato con indicatori o audit UX; modalità di formalizzazione e validazione dei requisiti da approfondire.
 
 ## Uso professionale dell’IA
 - Ha utilizzato diverse IA per accelerare lo sviluppo di applicazioni e per revisionare il codice.
@@ -495,6 +501,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 76 | Contributo personale e IA | Ha ideato, progettato, definito la logica e scritto il codice; IA utilizzata per le parti più complesse, revisione e commenti. Dopo il passaggio di consegne da un processo manuale, ha investito molto tempo e ha perseguito la manutenibilità per i successori. |
 | 77 | Risparmio di tempo e prevenzione errori EDD | Prima anche un'intera mattinata per controlli manuali email per email e verifiche in Excel/gestionale; dopo controlli più volte al giorno tramite pochi click, fino a un'ora complessiva al giorno secondo la stima dichiarata. Evoluzione: controllo dei tracciati in spedizione, correzione prima della consegna e rigenerazione senza alterare i dati originali. |
 | 78 | Adozione, formazione e passaggio di consegne | Inizialmente unico utilizzatore; prima delle dimissioni ha formato altri colleghi, che attualmente gestiscono il progetto secondo quanto riferito. Numero di operatori e sedi non specificati. |
+| 79 | Raccolta dei requisiti e usabilità | Raccoglieva direttamente tutte le esigenze dei colleghi e cercava di trasformarle in un prodotto concreto cucito intorno alle loro necessità, con l'obiettivo di massima facilità d'uso. |
 | 67 | Estrazioni e anomalie dati | Le estrazioni erano normalmente finalizzate a fornire dati lavorabili o destinati al cliente. Se dopo la consegna venivano segnalati dati mancanti o anomali, partiva un'indagine per individuarne la causa. |
 
 ---
@@ -513,4 +520,4 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 6. Prima di iniziare la ricerca di offerte, completare e validare l’intervista, analizzare il CV e concordare la scheda professionale.
 7. Riutilizzare il dossier per CV, lettere, LinkedIn, colloqui e selezione delle offerte, adattando il linguaggio al ruolo senza alterare i fatti.
 
-**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 78.**
+**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 79.**
