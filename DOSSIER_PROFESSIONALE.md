@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 70 completata, prossima domanda 71.
+**Stato:** intervista in corso; domanda 71 completata, prossima domanda 72.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -184,6 +184,17 @@ L'utente conferma di aver effettuato direttamente interventi sui dati, tra cui:
 Per le modalità operative utilizzava sia query SQL sia la visualizzazione/interfaccia del gestionale. Sceglieva il metodo in base alla velocità e alla precisione richieste dall'operazione. Ha indicato in particolare l'uso di SQL per eliminare duplicati e aggiornare codifiche/anagrafiche, ma ha precisato che poteva eseguire le operazioni anche direttamente dall'interfaccia del gestionale.
 
 **Valutazione prudente:** esperienza operativa concreta di manutenzione e correzione dei dati tramite SQL e interfaccia applicativa. Non sono ancora precisati i tipi di query utilizzati, i permessi effettivi, le procedure di autorizzazione, l'uso di transazioni o le verifiche/backup prima delle modifiche dirette.
+
+## Costruzione e riutilizzo delle query SQL – domanda 71
+L'utente utilizzava entrambe le modalità, scegliendo in base alla complessità dell'operazione:
+- partiva da query SQL già esistenti e le adattava quando erano pertinenti;
+- costruiva spesso query da zero;
+- individuava le tabelle coinvolte e i campi comuni da utilizzare per eventuali collegamenti tramite `JOIN`;
+- definiva quindi la query in funzione dell'attività da svolgere;
+- salvava le query create per poterle riutilizzare in lavori successivi, evitando di riscriverle e velocizzando le operazioni.
+
+**Valutazione prudente:** esperienza pratica nella costruzione e nell'adattamento di query SQL, con capacità dichiarata di individuare tabelle, campi comuni e collegamenti tra tabelle. L'archiviazione delle query riutilizzabili mostra un metodo orientato all'efficienza. La padronanza di query articolate, ottimizzazione e funzionalità SQL avanzate resta da verificare.
+
 
 ## Precauzioni prima delle modifiche SQL – domanda 70
 L'utente precisa che non eseguiva mai modifiche o cancellazioni alla cieca, anche quando la query era già stata ampiamente testata. Il suo metodo abituale era:
@@ -384,6 +395,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 68 | Verifica delle anomalie | Controllava query SQL, tabelle di origine e coerenza con il gestionale; si confrontava con il richiedente per verificare possibili errori nella richiesta, configurazioni errate o dati mancanti a monte dal laboratorio. |
 | 69 | Interventi diretti sui dati | Modificava/correggeva record, inseriva dati mancanti, eliminava duplicati e aggiornava codifiche/anagrafiche. Usava sia SQL sia l'interfaccia del gestionale, scegliendo in base a velocità e precisione; ha indicato SQL in particolare per duplicati e aggiornamento di codifiche/anagrafiche. |
 | 70 | Precauzioni prima delle modifiche SQL | Non interveniva mai alla cieca: prima eseguiva SELECT, poi UPDATE/DELETE mirati e controllava il dato dopo la modifica. Conservava una copia temporanea dei dati originali in Excel. Limitava gli interventi a record specifici, evitando modifiche o cancellazioni massive; si definisce junior nella scrittura SQL e nella manutenzione/controllo del DB. |
+| 71 | Costruzione e riutilizzo delle query SQL | Utilizzava sia query esistenti da adattare sia query costruite da zero. Individuava tabelle e campi comuni per gli eventuali JOIN, costruiva la query e salvava quelle utili per riutilizzarle in lavori successivi e velocizzare il lavoro. |
 | 67 | Estrazioni e anomalie dati | Le estrazioni erano normalmente finalizzate a fornire dati lavorabili o destinati al cliente. Se dopo la consegna venivano segnalati dati mancanti o anomali, partiva un'indagine per individuarne la causa. |
 
 ---
@@ -402,4 +414,4 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 6. Prima di iniziare la ricerca di offerte, completare e validare l’intervista, analizzare il CV e concordare la scheda professionale.
 7. Riutilizzare il dossier per CV, lettere, LinkedIn, colloqui e selezione delle offerte, adattando il linguaggio al ruolo senza alterare i fatti.
 
-**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 70.**
+**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 71.**
