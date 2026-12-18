@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 75 completata, prossima domanda 76. Manuale tecnico del gestionale EDD/VVL ricevuto e analizzato; codice sorgente non ancora esaminato.
+**Stato:** intervista in corso; domanda 75 completata, prossima domanda 76. Manuale tecnico e file Excel/VBA del gestionale EDD/VVL ricevuti e analizzati staticamente; contributo personale ai componenti da precisare nella domanda 76.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -101,14 +101,14 @@ iva progressivamente la conoscenza.
 - Registrava in Excel la codifica implementata, la data e l'operatore.
 - In caso di errore Eni per mancata codifica, verificava automaticamente se nel sistema interno fosse presente la codifica associata al parametro corretto.
 - Il manuale operativo del sistema descrive un flusso più ampio di gestione EDD/VVL multiutente: importazione da Gmail e file EDD, controlli massivi, interrogazioni Oracle LW8PROD, gestione dei casi non risolti, sincronizzazione tramite Google Drive/Sheets, strumenti di ricerca CAS tramite PubChem e generazione di file per richieste a ENI e rigenerazione SDG.
-- Il manuale descrive inoltre controlli di esclusione, gestione dei casi da valutare e procedure di scrittura su Oracle con transazioni SQL e Commit/Rollback. La responsabilità personale nello sviluppo di ciascuna funzione e i dettagli implementativi sono da verificare sul codice.
+- Il manuale descrive inoltre controlli di esclusione, gestione dei casi da valutare e procedure di scrittura su Oracle con transazioni SQL e Commit/Rollback. Le principali funzionalità sono state riscontrate anche nel codice VBA (analisi statica); la responsabilità personale nello sviluppo di ciascuna funzione è ancora da approfondire.
 - L'applicativo era collegato a un foglio/database Excel con centinaia di codifiche cliente e al gestionale SQL.
 - Le codifiche erano registrate in Excel e caricate nel database del gestionale tramite SQL.
 - Il gestionale leggeva notifiche email di mancata codifica, le archiviava in un registro, verificava se fossero già state richieste o implementate e rispondeva in base all'esito.
 - Se una codifica era presente, il processo restituiva esito positivo; se mancava, veniva avviata la richiesta al cliente e la successiva implementazione. In caso di codifiche differenti per lo stesso componente, veniva svolta un'analisi per individuare quella corretta.
 - Prima il processo era manuale o non gestito.
 - Competenze trasferibili: individuazione di anomalie e duplicati, analisi delle cause, mapping codifiche, controllo e gestione dati, workflow automation, integrazione applicativa e analisi di processo.
-- Da approfondire: architettura tecnica precisa, grado di autonomia nelle query, responsabilità di ciascun passaggio e risultati quantitativi del gestionale.
+- Da approfondire: contributo personale all’architettura e ai singoli componenti, grado di autonomia nelle query, effettiva adozione e risultati quantitativi del gestionale.
 
 ## 3. Automazione etichette per controlli strumentali
 - Problema: gli operatori scrivevano manualmente ogni giorno le etichette delle provette per i controlli strumentali.
@@ -237,7 +237,26 @@ Il gestionale Excel/VBA interrogava il database del gestionale aziendale e resti
 - generazione di file per SDG da rigenerare e richieste verso ENI;
 - procedure SQL che il manuale descrive come transazionali, con Commit/Rollback, oltre a funzioni di esclusione dei codici d'errore.
   
-**Valutazione prudente:** il manuale documenta un processo applicativo articolato di gestione delle segnalazioni, riconciliazione delle codifiche, interrogazione del database, gestione delle eccezioni e coordinamento multiutente. Le funzionalità sono descritte nel manuale, ma prima di attribuire al candidato la progettazione o lo sviluppo di ogni singolo componente occorre verificare il suo contributo personale, il codice VBA/SQL/Apps Script e le parti fornite da sistemi o servizi esterni. Il codice sorgente e le eventuali sezioni mancanti del manuale sono ancora da esaminare.
+**Valutazione prudente:** il manuale documenta un processo applicativo articolato di gestione delle segnalazioni, riconciliazione delle codifiche, interrogazione del database, gestione delle eccezioni e coordinamento multiutente. Le funzionalità sono descritte nel manuale, ma prima di attribuire al candidato la progettazione o lo sviluppo di ogni singolo componente occorre verificare il suo contributo personale, il codice VBA/SQL/Apps Script e le parti fornite da sistemi o servizi esterni. Il codice VBA è stato successivamente esaminato staticamente (vedi approfondimento seguente); il sorgente Apps Script e le eventuali sezioni mancanti del manuale non sono stati esaminati.
+
+## Evidenza tecnica del gestionale – analisi statica del file Excel/VBA
+**Data analisi:** 18 dicembre 2026. **Fonte:** file Excel con macro fornito dall'interessato, confrontato con il manuale operativo. Non sono state eseguite macro, interrogazioni al database o chiamate esterne; il file originale non è stato modificato né caricato nel repository.
+
+L'analisi del codice VBA e della struttura del workbook ha riscontrato:
+- 12 fogli di lavoro, di cui uno tecnico nascosto; 8 moduli standard VBA, una UserForm e moduli evento del workbook e dei fogli.
+- Circa 5.800 righe di sorgente VBA (incluse righe vuote, commenti e attributi), 91 dichiarazioni di Sub/Function; non equivalgono a 91 funzionalità distinte.
+- Un foglio di riferimento con oltre 30.000 righe non vuote, intestazioni comprese; ulteriori registri con migliaia di righe. È una misura del volume presente nella copia analizzata, non del numero di anomalie risolte o del risparmio di tempo.
+- UserForm con filtri e comandi di gestione; code di segnalazioni e casi da approfondire, importazione di file e diagnostica progettuale.
+- Motore di confronto basato su array e Scripting.Dictionary, con mappe di riferimento, normalizzazione dei valori e verifiche di esistenza; ottimizzazione delle operazioni Excel mediante gestione del ricalcolo e aggiornamento schermo.
+- Interazioni SQL con Oracle tramite ADODB: query di estrazione, inserimento/aggiornamento e routine di controllo/esclusione; BeginTrans, CommitTrans e RollbackTrans presenti in tre procedure relative alle scritture. Ciò documenta la logica prevista, non garantisce assenza di errori o integrità end-to-end.
+- Integrazioni HTTP con Google e PubChem, gestione di timeout e risposte, sincronizzazione PUSH/PULL con logica di chiavi e serializzazione dei dati; ricerca CAS e generazione di file di output.
+- Gestione degli errori, tracciabilità e riferimenti a data/operatore nel codice; esportazione e funzionalità di rigenerazione dei tracciati.
+
+**Limiti:** verifica statica, non collaudo funzionale o audit di sicurezza. Il codice lato servizi cloud non è incluso nell'analisi; la sincronizzazione e la reale gestione della concorrenza multiutente non sono state validate. Alcune descrizioni del manuale (es. asincronia della ricerca web) non corrispondono alla modalità sincrona riscontrata nelle chiamate VBA. Non sono stati verificati tempi di utilizzo, diffusione effettiva o risultati economici. Le evidenze dimostrano la complessità dell'applicativo, non ancora l'autonomia di scrittura di tutto il codice da parte dell'interessato.
+
+**Competenze professionali da valorizzare, previa conferma del contributo personale:** analisi funzionale dei processi, automazione operativa Excel/VBA, qualità e riconciliazione dei dati, integrazione applicativa SQL/HTTP, gestione delle eccezioni, interfacce operative, documentazione e collaudo.
+
+**Domanda 76 (da porre):** quale parte del gestionale è stata ideata, progettata, programmata, verificata e rilasciata personalmente dall'interessato? Quale parte è stata realizzata con l'aiuto dell'IA, da colleghi o da altri sistemi già disponibili?
 
 ## Costruzione e riutilizzo delle query SQL – domanda 71
 L'utente utilizzava entrambe le modalità, scegliendo in base alla complessità dell'operazione:
