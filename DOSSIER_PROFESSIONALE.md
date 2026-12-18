@@ -186,13 +186,16 @@ Per le modalità operative utilizzava sia query SQL sia la visualizzazione/inter
 **Valutazione prudente:** esperienza operativa concreta di manutenzione e correzione dei dati tramite SQL e interfaccia applicativa. Non sono ancora precisati i tipi di query utilizzati, i permessi effettivi, le procedure di autorizzazione, l'uso di transazioni o le verifiche/backup prima delle modifiche dirette.
 
 ## Precauzioni prima delle modifiche SQL – domanda 70
-L'utente precisa che **non eseguiva mai direttamente una query di cancellazione senza prima verificare i dati**, soprattutto quando l'operazione comportava l'eliminazione di record.
-- Eseguiva prima una `SELECT` per controllare i dati/record interessati.
-- Utilizzava `DELETE` solo su record puntuali e identificati.
-- Evitava di applicare cancellazioni a insiemi ampi o grandi quantità di dati.
+L'utente precisa che non eseguiva mai modifiche o cancellazioni alla cieca, anche quando la query era già stata ampiamente testata. Il suo metodo abituale era:
+- eseguire prima una `SELECT` per identificare e verificare i record interessati;
+- effettuare l'intervento mirato tramite `UPDATE` o `DELETE`;
+- controllare successivamente il dato modificato per verificare l'esito;
+- conservare una copia temporanea in Excel dei dati originali, prima dell'intervento;
+- limitare le query a record specifici e non applicare aggiornamenti o cancellazioni massive su grandi insiemi di dati.
 
-**Valutazione prudente:** metodo operativo basato sulla verifica preventiva tramite `SELECT` e sulla delimitazione delle cancellazioni a record specifici. Non sono ancora confermati backup dedicati prima di ogni modifica SQL, conteggio preventivo delle righe, uso di transazioni o altre procedure formali di rollback.
+L'utente precisa inoltre di essere stato junior nella scrittura di query SQL e nelle attività di manutenzione e controllo del database. Le operazioni erano quindi circoscritte e mirate, non interventi massivi né attività di amministrazione avanzata del database.
 
+**Valutazione prudente:** esperienza operativa concreta di manutenzione dei dati tramite SQL, con verifica preventiva tramite `SELECT`, modifica mirata, controllo successivo del risultato e copia temporanea dei dati originali in Excel. Dimostra un approccio cauto e consapevole del rischio di modifiche errate. Non attribuire competenze SQL avanzate, amministrazione DB, gestione di transazioni o procedure formali di rollback: non sono state dichiarate.
 
 ## Verifica delle anomalie nelle estrazioni – domanda 68
 Quando un collega segnalava dati mancanti o risultati anomali dopo un'estrazione, l'utente svolgeva verifiche per individuare l'origine del problema:
@@ -380,7 +383,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 67 | Estrazioni dati e anomalie | Le estrazioni servivano a fornire dati lavorabili ai colleghi o informazioni ai clienti. Si limitava normalmente al recupero richiesto; se il collega rilevava dati mancanti o anomalie dopo la consegna, partiva un'indagine sulle cause. |
 | 68 | Verifica delle anomalie | Controllava query SQL, tabelle di origine e coerenza con il gestionale; si confrontava con il richiedente per verificare possibili errori nella richiesta, configurazioni errate o dati mancanti a monte dal laboratorio. |
 | 69 | Interventi diretti sui dati | Modificava/correggeva record, inseriva dati mancanti, eliminava duplicati e aggiornava codifiche/anagrafiche. Usava sia SQL sia l'interfaccia del gestionale, scegliendo in base a velocità e precisione; ha indicato SQL in particolare per duplicati e aggiornamento di codifiche/anagrafiche. |
-| 70 | Precauzioni prima delle modifiche SQL | Non eseguiva mai una cancellazione alla cieca: prima usava una SELECT per verificare i dati e limitava DELETE a record puntuali, evitando cancellazioni su insiemi ampi. Backup specifici, conteggio righe e transazioni non ancora confermati. |
+| 70 | Precauzioni prima delle modifiche SQL | Non interveniva mai alla cieca: prima eseguiva SELECT, poi UPDATE/DELETE mirati e controllava il dato dopo la modifica. Conservava una copia temporanea dei dati originali in Excel. Limitava gli interventi a record specifici, evitando modifiche o cancellazioni massive; si definisce junior nella scrittura SQL e nella manutenzione/controllo del DB. |
 | 67 | Estrazioni e anomalie dati | Le estrazioni erano normalmente finalizzate a fornire dati lavorabili o destinati al cliente. Se dopo la consegna venivano segnalati dati mancanti o anomali, partiva un'indagine per individuarne la causa. |
 
 ---
