@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 71 completata, prossima domanda 72.
+**Stato:** intervista in corso; domanda 72 completata, prossima domanda 73.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -184,6 +184,15 @@ L'utente conferma di aver effettuato direttamente interventi sui dati, tra cui:
 Per le modalità operative utilizzava sia query SQL sia la visualizzazione/interfaccia del gestionale. Sceglieva il metodo in base alla velocità e alla precisione richieste dall'operazione. Ha indicato in particolare l'uso di SQL per eliminare duplicati e aggiornare codifiche/anagrafiche, ma ha precisato che poteva eseguire le operazioni anche direttamente dall'interfaccia del gestionale.
 
 **Valutazione prudente:** esperienza operativa concreta di manutenzione e correzione dei dati tramite SQL e interfaccia applicativa. Non sono ancora precisati i tipi di query utilizzati, i permessi effettivi, le procedure di autorizzazione, l'uso di transazioni o le verifiche/backup prima delle modifiche dirette.
+
+## Verifica dei risultati delle query e dei JOIN – domanda 72
+Per verificare i risultati delle query, l'utente adottava un metodo personale basato sull'esportazione dei dati in Excel. Una volta scaricati i risultati:
+- effettuava una pulizia dei dati;
+- cercava eventuali duplicati utilizzando la formattazione condizionale;
+- utilizzava conteggi e controlli in Excel per esaminare i risultati.
+
+**Valutazione prudente:** esperienza pratica di controllo dei risultati delle estrazioni tramite Excel, con individuazione di duplicati e verifica attraverso conteggi e pulizia dei dati. Non è ancora chiaro se confrontasse sistematicamente il numero di record prima e dopo ogni JOIN, né se verificasse sempre la cardinalità delle relazioni direttamente nel database.
+
 
 ## Costruzione e riutilizzo delle query SQL – domanda 71
 L'utente utilizzava entrambe le modalità, scegliendo in base alla complessità dell'operazione:
@@ -396,6 +405,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 69 | Interventi diretti sui dati | Modificava/correggeva record, inseriva dati mancanti, eliminava duplicati e aggiornava codifiche/anagrafiche. Usava sia SQL sia l'interfaccia del gestionale, scegliendo in base a velocità e precisione; ha indicato SQL in particolare per duplicati e aggiornamento di codifiche/anagrafiche. |
 | 70 | Precauzioni prima delle modifiche SQL | Non interveniva mai alla cieca: prima eseguiva SELECT, poi UPDATE/DELETE mirati e controllava il dato dopo la modifica. Conservava una copia temporanea dei dati originali in Excel. Limitava gli interventi a record specifici, evitando modifiche o cancellazioni massive; si definisce junior nella scrittura SQL e nella manutenzione/controllo del DB. |
 | 71 | Costruzione e riutilizzo delle query SQL | Utilizzava sia query esistenti da adattare sia query costruite da zero. Individuava tabelle e campi comuni per gli eventuali JOIN, costruiva la query e salvava quelle utili per riutilizzarle in lavori successivi e velocizzare il lavoro. |
+| 72 | Verifica dei risultati delle query e dei JOIN | Esportava i risultati in Excel e svolgeva una pulizia dei dati, controllando eventuali duplicati con formattazione condizionale e conteggi. |
 | 67 | Estrazioni e anomalie dati | Le estrazioni erano normalmente finalizzate a fornire dati lavorabili o destinati al cliente. Se dopo la consegna venivano segnalati dati mancanti o anomali, partiva un'indagine per individuarne la causa. |
 
 ---
@@ -414,4 +424,4 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 6. Prima di iniziare la ricerca di offerte, completare e validare l’intervista, analizzare il CV e concordare la scheda professionale.
 7. Riutilizzare il dossier per CV, lettere, LinkedIn, colloqui e selezione delle offerte, adattando il linguaggio al ruolo senza alterare i fatti.
 
-**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 71.**
+**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 72.**
