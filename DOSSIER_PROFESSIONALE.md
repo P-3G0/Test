@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 65 completata, prossima domanda 66.
+**Stato:** intervista in corso; domanda 66 completata, prossima domanda 67.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -236,6 +236,13 @@ La domanda 64 era:
 
 **Valutazione prudente:** esperienza concreta di test funzionali, verifica della gestione degli errori, correzione iterativa dei bug e validazione con utenti reali (UAT informale). Non sono ancora dimostrati test automatici, test di regressione formalizzati o un processo QA strutturato.
 
+## Rilascio in produzione – domanda 66
+- Dopo aver completato i test sulla copia, utilizza quella stessa versione testata come nuova versione di produzione.
+- Conserva la precedente versione di produzione in una cartella dedicata allo storico.
+- Prima del passaggio in produzione applica il processo di verifica già descritto: test con valori corretti, introduzione di errori per verificare la gestione delle anomalie, correzione dei bug e ulteriori test; quando previsto, coinvolgimento di un collega per prove dal punto di vista utente.
+
+**Valutazione prudente:** descrive un processo pratico di promozione della versione testata a produzione e conservazione della precedente versione come storico, utile per mantenere una copia della situazione precedente. Non sono ancora chiariti un piano di rollback formalizzato, le comunicazioni agli utenti, i controlli successivi al rilascio o la gestione di eventuali anomalie in produzione.
+
 ## Gestione delle modifiche – domanda 65
 - Prima di ogni intervento esegue sempre una copia di sicurezza, indipendentemente dal tipo di modifica.
 - Valuta preventivamente se la modifica è fattibile, quale impatto può avere e soprattutto se il tempo necessario per realizzarla è proporzionato alla richiesta e al beneficio atteso.
@@ -326,6 +333,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 63 | Documentazione | Commenta il codice e prepara PDF funzionali con scopo, funzioni, pulsanti, schermate e tabelle; usa IA per migliorare sintassi, commenti e leggibilità del codice. |
 | 64 | Test e collaudo | Prima testa con valori corretti, poi introduce errori intenzionali, corregge i bug e ripete i test; infine coinvolge un collega per prove reali e validazione dell'usabilità e dell'efficacia operativa. |
 | 65 | Gestione delle modifiche | Esegue sempre una copia di sicurezza; valuta fattibilità, impatto e proporzionalità tra tempo di sviluppo e beneficio. Se la richiesta è sproporzionata propone alternative. Testa sempre su una copia/ambiente di test. |
+| 66 | Rilascio in produzione | Promuove a produzione la stessa versione già testata; conserva la precedente versione di produzione in una cartella storico. Prima del rilascio completa i test descritti in precedenza. |
 
 ---
 
@@ -343,4 +351,4 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 6. Prima di iniziare la ricerca di offerte, completare e validare l’intervista, analizzare il CV e concordare la scheda professionale.
 7. Riutilizzare il dossier per CV, lettere, LinkedIn, colloqui e selezione delle offerte, adattando il linguaggio al ruolo senza alterare i fatti.
 
-**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 65.**
+**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 66.**
