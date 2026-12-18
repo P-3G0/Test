@@ -243,6 +243,13 @@ La domanda 64 era:
 
 **Valutazione prudente:** esperienza concreta di test funzionali, verifica della gestione degli errori, correzione iterativa dei bug e validazione con utenti reali (UAT informale). Non sono ancora dimostrati test automatici, test di regressione formalizzati o un processo QA strutturato.
 
+## Estrazioni dati e gestione delle anomalie – domanda 67
+- Le estrazioni richieste dal gestionale/database avevano normalmente lo scopo di fornire ai colleghi dati lavorabili oppure informazioni da consegnare ai clienti.
+- Nell'attività ordinaria si limitava a recuperare ed estrarre i dati richiesti; non svolgeva necessariamente un controllo autonomo sistematico di completezza o coerenza su ogni estrazione.
+- Se, dopo la consegna, il collega che aveva richiesto l'estrazione notava dati mancanti o anomalie, iniziava un'indagine per capire la causa.
+
+**Valutazione prudente:** esperienza concreta di estrazione e preparazione di dati per uso interno o verso clienti. L'analisi di anomalie e la data quality risultano attività attivate in seguito a una segnalazione, non un controllo sistematico autonomo su ogni estrazione. Da approfondire il contributo personale nelle indagini successive.
+
 ## Rilascio in produzione – domanda 66
 - Dopo aver completato i test sulla copia, utilizza quella stessa versione testata come nuova versione di produzione.
 - Conserva la precedente versione di produzione in una cartella dedicata allo storico.
@@ -341,6 +348,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 64 | Test e collaudo | Prima testa con valori corretti, poi introduce errori intenzionali, corregge i bug e ripete i test; infine coinvolge un collega per prove reali e validazione dell'usabilità e dell'efficacia operativa. |
 | 65 | Gestione delle modifiche | Esegue sempre una copia di sicurezza; valuta fattibilità, impatto e proporzionalità tra tempo di sviluppo e beneficio. Se la richiesta è sproporzionata propone alternative. Testa sempre su una copia/ambiente di test. |
 | 66 | Rilascio in produzione | Promuove a produzione la stessa versione già testata; conserva la precedente versione di produzione in una cartella storico. Prima del rilascio completa i test descritti in precedenza. |
+| 67 | Estrazioni dati e anomalie | Le estrazioni servivano a fornire dati lavorabili ai colleghi o informazioni ai clienti. Si limitava normalmente al recupero richiesto; se il collega rilevava dati mancanti o anomalie dopo la consegna, partiva un'indagine sulle cause. |
 | 67 | Estrazioni e anomalie dati | Le estrazioni erano normalmente finalizzate a fornire dati lavorabili o destinati al cliente. Se dopo la consegna venivano segnalati dati mancanti o anomali, partiva un'indagine per individuarne la causa. |
 
 ---
