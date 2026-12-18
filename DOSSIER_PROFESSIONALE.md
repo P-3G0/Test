@@ -232,7 +232,9 @@ Valutazione provvisoria:
 ## Collaudo applicativo – ancora da approfondire
 La domanda 64 è stata posta ma non ha ancora ricevuto risposta:
 “Quando realizzi un'applicazione, come verifichi che funzioni correttamente prima di consegnarla? Provi anche inserimenti errati o dati mancanti, valori fuori dai limiti, operazioni ripetute, casi particolari e modifiche che potrebbero compromettere funzioni già funzionanti? Oppure ti concentri principalmente sui casi normali?”
-**Risposta: in attesa.**
+**Risposta raccolta:** prima esegue test con valori corretti per verificare che i comportamenti richiesti siano rispettati; successivamente introduce volutamente errori per controllare che vengano gestiti. Corregge gli eventuali bug e ripete i test. In una fase successiva affida l'applicazione a un collega per prove reali dal punto di vista dell'utente, verificando che architettura, logica ed esperienza d'uso siano chiare e coerenti con le aspettative e che lo strumento non faccia perdere più tempo rispetto al processo precedente. Cerca di realizzare soluzioni il più possibile user-friendly, nei limiti del possibile.
+
+**Valutazione prudente:** esperienza concreta di test funzionali, verifica della gestione degli errori, correzione iterativa dei bug e validazione con utenti reali (UAT informale). Non sono ancora dimostrati test automatici, test di regressione formalizzati o un processo QA strutturato.
 
 ---
 
@@ -314,7 +316,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 61 | Query complesse | Ritiene di poterle comprendere e modificare con strumenti per verificarle e tempo per concentrarsi. |
 | 62 | Priorità e stress | Prioritizza per impatto e blocco operativo, non per gerarchia o ordine di arrivo; comunica le urgenze agli altri richiedenti. Lavora meglio concentrato. |
 | 63 | Documentazione | Commenta il codice e prepara PDF funzionali con scopo, funzioni, pulsanti, schermate e tabelle; usa IA per migliorare sintassi, commenti e leggibilità del codice. |
-| 64 | Test e collaudo | Domanda posta; risposta ancora da raccogliere. |
+| 64 | Test e collaudo | Prima testa con valori corretti, poi introduce errori intenzionali, corregge i bug e ripete i test; infine coinvolge un collega per prove reali e validazione dell'usabilità e dell'efficacia operativa. |
 
 ---
 
