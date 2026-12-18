@@ -1,0 +1,335 @@
+# Dossier professionale – Intervista e risposte
+**Documento master aggiornabile – versione 1.0**  
+**Data aggiornamento:** 18 dicembre 2026  
+**Stato:** intervista in corso; domanda 64 in attesa di risposta.
+
+## Scopo del documento
+Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
+- esperienze e attività raccontate dall’interessato;
+- competenze concretamente utilizzate;
+- competenze autodichiarate ma da verificare;
+- conoscenze introduttive;
+- condizioni e preferenze lavorative.
+
+Il documento è una base di lavoro per CV, profilo LinkedIn, preparazione ai colloqui, valutazione delle competenze e successiva ricerca di opportunità. Non attribuire competenze non dimostrate e non trasformare conoscenze introduttive in padronanza professionale.
+
+---
+
+# PARTE 1 – Profilo professionale emerso
+
+## Sintesi
+Professionista con circa 20 anni di esperienza integrata tra laboratorio analitico, supporto IT, gestione applicativa, dati e automazione dei processi. Percorso iniziato come analista chimico e sviluppato progressivamente verso un ruolo di raccordo tra utenti, processi di laboratorio, gestionali, database e ufficio IT.
+
+La direzione professionale desiderata è una **figura ibrida** che combini:
+- gestione e supporto applicativo;
+- analisi e gestione dei dati;
+- Excel, VBA, Access e SQL;
+- automazione dei processi;
+- strumenti di intelligenza artificiale e integrazione tra applicativi;
+- analisi e miglioramento dei processi aziendali.
+
+Non si identifica come programmatore o informatico tradizionale. Il valore distintivo da verificare e documentare è la capacità di comprendere un processo operativo, individuare inefficienze o problemi e contribuire alla progettazione di una soluzione concreta, facendo da collegamento tra utenti e funzione IT.
+
+## Ruoli da esplorare, non ancora assegnati come qualifiche definitive
+- Application Specialist / Application Support Specialist evoluto.
+- LIMS Specialist / LIMS Application Specialist.
+- Functional Application Analyst.
+- Data Specialist / Data Quality Specialist.
+- Business Process Analyst.
+- Automation Specialist / Business Automation Specialist.
+- Digital Process / Digital Transformation Specialist.
+- Ruoli ibridi di supporto applicativo, dati e automazione con uso professionale dell’IA.
+
+Non presentare il candidato come AI Engineer, sviluppatore software senior o amministratore database/infrastruttura senza ulteriori prove.
+
+---
+
+# PARTE 2 – Esperienze professionali
+
+## Esperienza iniziale – azienda di depurazione acque
+- Durata: circa 6 mesi dopo la scuola.
+- Attività: analista chimico e tecnico manutentore.
+
+## Mérieux NutriSciences – analista di laboratorio
+- Periodo: 2005–2020.
+- Attività: campionamento, preparazione di campioni solidi e liquidi, chimica di base e gascromatografia.
+- Nel tempo ha iniziato a creare automazioni, soprattutto con Excel e VBA, per semplificare attività ripetitive.
+- La capacità di intervenire su PC, Excel e piccoli strumenti operativi, nonché l’aiuto fornito ai colleghi, è stata notata dal responsabile.
+- Il passaggio verso un ruolo ibrido laboratorio/IT è stato proposto dal responsabile dopo aver osservato i risultati delle automazioni.
+
+## Mérieux NutriSciences – supporto IT e gestione applicativa
+- Periodo: 2020–2026.
+- Supporto tecnico informatico alla sede, gestione dei gestionali interni e sviluppo di utility applicative per il laboratorio.
+- Primo punto di contatto locale per problematiche IT; riferisce di risolvere autonomamente circa il 90% delle problematiche, scalando quelle più complesse all’IT centrale.
+- Gestione ticket, richieste e priorità in base all’impatto sul lavoro e sulla produzione del laboratorio.
+- Attività quotidiane: controllo ticket, verifica errori applicativi, controllo VVL (ENI), aggiornamento anagrafiche, implementazioni, estrazioni SQL, correzione bug e troubleshooting.
+- Analisi dei problemi attraverso colloquio con l’utente, ricostruzione della fase del processo in cui si verifica l’errore e verifica delle possibili cause: errore di inserimento, gestionale, software strumentale, configurazione o impostazione dell’analisi.
+- Richiedeva i dettagli via ticket per garantire tracciabilità; documentava le operazioni eseguite e comunicava la soluzione e le indicazioni per evitare recidive.
+- Se il problema superava competenze o autorizzazioni disponibili, effettuava escalation al SISINF/IT centrale.
+- Per modifiche ai gestionali utilizzava, quando previsto, ambiente DEV, testava e poi procedeva al rilascio in PROD. Per attività ripetitive aveva creato automazioni VBA per caricare informazioni nelle tabelle corrette; dopo l’inserimento effettuava estrazioni per verificare presenza e correttezza dei dati.
+- La conoscenza dei gestionali era disomogenea: buona conoscenza delle tabelle e relazioni dell’applicativo Access interno; sul gestionale più recente svolgeva estrazioni, implementazione di informazioni e gestione dati, mentre ne approfond
+iva progressivamente la conoscenza.
+- Ha lasciato il lavoro nel 2026 per mancanza di crescita professionale ed economica. Dopo circa 20 anni percepiva circa 1.400 € netti mensili.
+
+## LabWare LIMS
+- Utilizzo operativo di LabWare.
+- Gestione anagrafiche, utenti, estrazioni e codifiche.
+- Creazione/disattivazione account, assegnazione ruoli e gruppi, gestione permessi di accesso alle funzioni e autorizzazioni sui dati.
+- Corso LabWare Admin 1.
+- Non attribuire configurazione avanzata, scripting LIMS o amministrazione infrastrutturale senza verifica.
+
+---
+
+# PARTE 3 – Progetti e risultati concreti
+
+## 1. Gestionale Access per materiali di riferimento
+- Problema iniziale: informazioni distribuite in numerosi fogli Excel disordinati.
+- Obiettivo: centralizzare e controllare i dati e il processo.
+- Funzioni: registrazione nuovi lotti e materiali; gestione ricette per materiali secondari; registrazione delle soluzioni e delle concentrazioni effettive; stampa barcode; monitoraggio scadenze, magazzino e giacenze.
+- Contributo personale: progettazione e gestione della struttura delle tabelle, parte delle relazioni, maschere e parte del VBA.
+- Le attività più complesse di caricamento su SQL Server furono svolte dal SISINF, anche per la necessità di autorizzazioni amministrative non possedute.
+- Ha utilizzato strumenti di IA per accelerare lo sviluppo, poi ha fatto revisionare il codice per migliorarne sintassi, leggibilità, commenti e manutenibilità.
+- Approccio dichiarato pragmatico: prima realizzare una soluzione funzionante, poi ripulire e rendere comprensibile il codice. Non descrivere il codice iniziale come architettura software avanzata.
+
+## 2. Gestione codifiche cliente/analiti – Excel VBA e SQL
+- Contesto: un cliente forniva codifiche basate sulle descrizioni delle codifiche interne dei singoli analiti.
+- Soluzione: applicativo collegato a un foglio Excel/VBA con centinaia di codifiche cliente e al gestionale SQL.
+- Le codifiche erano registrate in un database Excel e caricate nel database del gestionale tramite SQL.
+- Il gestionale leggeva notifiche email di mancata codifica, le archiviava in un registro, verificava se fossero già state richieste o implementate e rispondeva in base all’esito.
+- Se una codifica era presente, il processo restituiva esito positivo; se mancava, veniva avviata la richiesta al cliente e la successiva implementazione. In caso di codifiche differenti per lo stesso componente, veniva svolta un’analisi per individuare quella corretta.
+- Prima il processo era manuale o non gestito.
+- Competenze trasferibili: mapping codifiche, data quality, data management, workflow automation, integrazione applicativa e analisi di processo.
+- Da approfondire: architettura tecnica precisa, grado di autonomia nelle query e responsabilità di ciascun passaggio.
+
+## 3. Automazione etichette per controlli strumentali
+- Problema: gli operatori scrivevano manualmente ogni giorno le etichette delle provette per i controlli strumentali.
+- Soluzione: catalogazione delle analisi e dei controlli necessari e creazione di un applicativo Excel che stampava direttamente le etichette.
+- Risultato dichiarato: risparmio di almeno un’ora al giorno, riduzione degli errori di trascrizione.
+- Il rischio residuo era la selezione errata dell’analisi da stampare.
+- L’applicativo è stato adottato da tutto il laboratorio e da più laboratori ed è ancora in uso.
+- Caso da valorizzare in CV e colloqui: comprensione del processo, automazione, strutturazione dati, adozione diffusa, risparmio di tempo e riduzione degli errori.
+
+## 4. Progetti personali con IA e automazione
+### Automazione fotovoltaico
+- Script in Google Sheets per importare letture giornaliere dell’inverter ricevute via email.
+- Importazione in tabelle, analisi mensile e annuale, confronto produzione/consumi/costi e generazione automatica di dashboard.
+- L’utente ha offerto di fornire il file per un’analisi più approfondita.
+
+### Calendario raccolta rifiuti
+- Script per creare un file iCal importabile in Google Calendar.
+- Il calendario contiene i ritiri annuali con giorno, ora e tipologia di rifiuto.
+
+### CODE QUEST
+- Progetto personale di applicazione/gioco didattico per imparare Python, SQL, VBA, Excel e altre materie.
+- L’utente descrive obiettivi e funzionalità con esempi e immagini, chiede proposte/prototipi e guida la progettazione attraverso iterazioni.
+- Usa l’IA per supportare architettura, codice, verifiche e implementazioni. Non attribuire competenze autonome di sviluppo software, DevOps o gestione avanzata GitHub senza prove.
+
+---
+
+# PARTE 4 – Metodo di lavoro e uso dell’intelligenza artificiale
+
+## Metodo dichiarato
+- Parte dalla descrizione del problema e del risultato desiderato, spesso con esempi e immagini.
+- Chiede all’IA di proporre esempi e alternative; da lì avvia la progettazione.
+- Preferisce definire i dettagli tramite un’intervista punto per punto.
+- Documenta le specifiche e le conserva su GitHub o in una posizione persistente per non perdere il contesto.
+- Richiede una demo o un prototipo iniziale per validare i requisiti.
+- Procede per step, aggiungendo funzionalità progressivamente.
+- Prima di modificare progetti esistenti chiede di controllare architettura, componenti coinvolti e possibili regressioni.
+- Lavora su copie per non compromettere la versione funzionante.
+- Esegue numerosi test sulle copie finché il risultato non corrisponde a quanto richiesto.
+- Se conosce il codice e ha tempo, lo legge e prova ad analizzare il problema; altrimenti descrive il problema con precisione, screenshot ed esempi e collabora alla diagnosi con l’IA.
+- Non accetta passivamente il primo output.
+- Riconosce di non poter valutare autonomamente ogni aspetto di qualità, sicurezza e architettura del codice.
+
+## Uso professionale dell’IA
+- Ha utilizzato diverse IA per accelerare lo sviluppo di applicazioni e per revisionare il codice.
+- L’uso non si limita alla generazione: comprende chiarimento dei requisiti, esplorazione di soluzioni, prototipazione, supporto al debugging, revisione di leggibilità e documentazione.
+- Interesse a imparare strumenti IA aziendali, Copilot/ChatGPT, automazioni, agenti intelligenti e integrazioni tra applicativi.
+- Preferisce un apprendimento pratico, con un equilibrio tra teoria e applicazione.
+- La competenza va descritta come uso pratico dell’IA a supporto di analisi e automazione, non come AI engineering.
+
+---
+
+# PARTE 5 – Competenze tecniche: classificazione prudente
+
+## Excel
+L’utente dichiara di aver utilizzato:
+- formule e funzioni (SE, CERCA.VERT, INDICE, CONFRONTA, SOMMA.PIÙ.SE e altre);
+- tabelle pivot;
+- filtri avanzati e gestione di grandi quantità di dati;
+- formattazione condizionale e convalida dati;
+- Power Query, ma molto meno rispetto agli altri strumenti;
+- macro e automazioni VBA;
+- grafici e dashboard.
+
+Valutazione provvisoria:
+- Excel: esperienza operativa concreta.
+- Power Query: conoscenza più limitata, da approfondire.
+- VBA: esperienza applicativa reale; l’utente ritiene di poter realizzare da zero un piccolo gestionale di magazzino con inserimento/modifica articoli, carico/scarico, ricerca, filtri, scorte minime, UserForm, report e dashboard. Si definisce un po’ arrugginito, ma ritiene di poterlo fare se non deve completarlo in tempi irrealistici.
+- Non assegnare automaticamente un livello avanzato: verificare esercizi e codice.
+
+## Access e database
+- Esperienza pratica nella progettazione di applicativi Access, tabelle, relazioni, maschere e VBA.
+- Ha lavorato su dati strutturati, anagrafiche, codifiche e processi gestionali.
+- Non attribuire amministrazione SQL Server o attività di migrazione server svolte autonomamente.
+
+## SQL
+- Esperienza lavorativa di estrazione dati, lettura e modifica di query, JOIN e gestione dati.
+- Conosce SELECT, WHERE e JOIN; ha utilizzato SQL in contesto gestionale.
+- Per query più complesse ha talvolta usato IA per generare il codice, poi testato il risultato.
+- In una prova dell’intervista ha impostato una query con SELECT, JOIN, SUM e COUNT per ottenere numero e valore degli ordini per cliente.
+- Ha scelto correttamente l’idea della LEFT JOIN e ha individuato SUM e COUNT; nella query di prova mancavano GROUP BY e alcune correzioni di sintassi/colonne.
+- La versione corretta richiedeva raggruppamento per cliente e, per includere clienti senza ordini, LEFT JOIN partendo da Clienti.
+- Valutazione provvisoria: basi pratiche e capacità di impostare query da consolidare; aggregazioni/GROUP BY e gestione NULL da verificare. Non attribuire SQL avanzato o amministrazione DB.
+- L’utente ritiene di poter comprendere e modificare query complesse se dispone degli strumenti per verificarne il funzionamento e può concentrarsi.
+
+## Power BI / Business Intelligence
+- Formazione autonoma, alcune lezioni online e qualche test per capire il funzionamento.
+- Nessun progetto professionale autonomo dimostrato.
+- Classificazione: conoscenza introduttiva, da consolidare.
+
+## Python
+- Situazione analoga a Power BI: conoscenza introduttiva, qualche lezione/test, nessuna autonomia di sviluppo dimostrata.
+- Non descrivere come competenza professionale operativa.
+
+## LabWare
+- Esperienza operativa su anagrafiche, utenti, ruoli, gruppi, permessi, estrazioni e codifiche.
+- Corso LabWare Admin 1.
+- Configurazione avanzata e scripting non verificati.
+
+## Altri strumenti e contesto
+- Google Sheets e Google Apps Script: uso personale; esperienza Apps Script limitata.
+- Sistema di ticketing SSP: uso lavorativo pratico.
+- GitHub: conoscenza introduttiva, iniziata durante il corso Data Analyst; per i progetti personali l’utente delega gran parte delle operazioni all’IA. Autonomia su branch, merge, rollback e workflow avanzati non dimostrata.
+
+---
+
+# PARTE 6 – Metodo di troubleshooting, qualità e documentazione
+
+## Troubleshooting
+- Prima raccoglie informazioni e ricostruisce il processo con l’utente.
+- Cerca di individuare il punto esatto in cui il flusso si blocca.
+- Valuta cause diverse: errore umano, dato inserito manualmente anziché automaticamente, gestionale, software strumentale, configurazione o impostazione dell’analisi.
+- Documenta via ticket le informazioni, le verifiche e le attività svolte.
+- Se non ha competenze o autorizzazioni sufficienti, effettua escalation.
+- A soluzione conclusa informa il richiedente e indica come evitare il ripetersi del problema.
+- Quando incontra un sistema sconosciuto raccoglie informazioni, esegue backup, cerca di comprendere linguaggio e logica, valuta cosa può modificare e consulta documentazione/manuali o fonti online se necessario.
+
+## Priorità e gestione delle urgenze
+- Stabilisce le priorità in base all’urgenza e all’impatto operativo, non in base alla gerarchia di chi richiede l’intervento né all’ordine di arrivo.
+- Esempio fornito: un problema che blocca la produzione segnalato da un collega ha precedenza su una richiesta meno urgente proveniente da un responsabile.
+- Avverte chi era in attesa che è subentrata un’urgenza e comunica il motivo della riprioritizzazione.
+- Riferisce di lavorare meglio quando può concentrarsi; lo stress e le interruzioni possono essere un fattore che lo penalizza.
+- La risposta sulle priorità mostra un metodo strutturato di valutazione dell’impatto e comunicazione agli stakeholder.
+
+## Documentazione e manutenibilità
+- Commentava il codice.
+- Preparava un PDF per ogni progetto con scopo, funzionalità, descrizione dei pulsanti e delle schermate, tabelle e relative funzioni.
+- Ha chiesto all’IA di revisionare il codice per correggere la sintassi, aggiungere commenti e renderlo leggibile e comprensibile anche a chi avrebbe dovuto mantenerlo in futuro.
+- Questo dimostra attenzione alla documentazione funzionale e alla trasferibilità della conoscenza.
+
+## Collaudo applicativo – ancora da approfondire
+La domanda 64 è stata posta ma non ha ancora ricevuto risposta:
+“Quando realizzi un'applicazione, come verifichi che funzioni correttamente prima di consegnarla? Provi anche inserimenti errati o dati mancanti, valori fuori dai limiti, operazioni ripetute, casi particolari e modifiche che potrebbero compromettere funzioni già funzionanti? Oppure ti concentri principalmente sui casi normali?”
+**Risposta: in attesa.**
+
+---
+
+# PARTE 7 – Formazione e lingue
+
+## Formazione
+- Diploma di Perito Chimico, ITIS P. Levi, Mirano, voto 73/100.
+- Corso LabWare Admin 1.
+- Corso Data Analyst – Talentform / Forma.Temp.
+- Formazione primo soccorso e antincendio.
+- Disponibile a frequentare ulteriore formazione, sia finanziata dall’azienda sia a pagamento, se realmente utile alla crescita.
+
+## Inglese
+- L’utente si descrive con un livello scolastico e una conoscenza attuale limitata.
+- Non attribuire un livello CEFR.
+- Lettura tecnica, comprensione orale, conversazione e scrittura professionale non sono ancora state verificate separatamente.
+
+---
+
+# PARTE 8 – Obiettivi e condizioni lavorative
+
+## Obiettivo professionale
+- Vuole continuare a lavorare con IA, Excel, VBA e automazioni, valorizzando ciò che sa già fare.
+- Vuole imparare a utilizzare professionalmente strumenti IA e possibilmente entrare in un’azienda che offra formazione, affiancamento e crescita.
+- Preferisce un mix tra supporto e miglioramento degli applicativi esistenti e sviluppo di nuovi progetti, automazioni e integrazioni.
+- Nel medio periodo desidera una figura ibrida che combini applicativi, dati, automazione, IA e analisi dei processi.
+- È aperto a maggiori responsabilità e coordinamento se avrà acquisito competenze e possibilità adeguate.
+
+## Condizioni dichiarate nell’intervista
+- Modalità: presenza, ibrido o remoto, senza preferenza rigida.
+- Full-time.
+- Per lavoro in presenza: disponibilità ordinaria entro 30 km da Zero Branco (TV); disposto a valutare distanze maggiori per opportunità particolarmente interessanti.
+- Preferisce mantenere la residenza attuale; non desidera trasferirsi.
+- Trasferte saltuarie: sì.
+- Pernottamento in trasferta: disponibile anche fino a 2 giorni consecutivi.
+- Orario: disponibile a turni e sabato se necessario; esclude il lavoro notturno.
+- Dimensione aziendale: nessuna preferenza.
+- Contratti: tempo indeterminato; tempo determinato con possibilità concreta di stabilizzazione.
+- Disponibilità: attualmente disoccupato, disponibile a iniziare subito.
+- Retribuzione minima desiderata: 1.800 € netti mensili.
+- Può valutare un ingresso inferiore solo in presenza di un percorso di crescita economica concreto, scritto, con importi, scadenze e criteri misurabili; non considera sufficienti promesse verbali.
+- Non ha preferenze rigide sulla dimensione dell’azienda.
+
+## Contesto retributivo e motivazione del cambiamento
+- Dopo circa 20 anni di esperienza percepiva circa 1.400 € netti al mese.
+- Ha lasciato il precedente lavoro per mancanza di possibilità di crescita professionale ed economica.
+- Cerca condizioni economiche più adeguate e una prospettiva di crescita reale.
+
+## Condizioni/ambienti da evitare
+- Assistenza tecnica telefonica continua, simile a un call center.
+- Ruoli senza autonomia e senza possibilità di crescita.
+- Ambienti lavorativi disorganizzati.
+- Preferisce poter lavorare con concentrazione, pianificazione e criteri di priorità chiari.
+
+---
+
+# PARTE 9 – Cronologia sintetica dell’intervista recente
+
+Le domande sono riportate in forma sintetica, preservando il contenuto delle risposte. Alcuni temi erano già stati affrontati in precedenti sessioni; la numerazione riprende dalla domanda 45.
+
+| N. | Tema | Risposta sintetica |
+|---:|---|---|
+| 45 | Disponibilità alla formazione | Sì, sia corsi finanziati sia corsi a pagamento, se utili. |
+| 46 | Inglese | Poco; livello scolastico. |
+| 47 | Distanza ordinaria | Conferma il limite ordinario di 30 km da Zero Branco; valuta distanze maggiori per opportunità interessanti. |
+| 48 | Trasferimento | Preferisce mantenere la residenza attuale. |
+| 49 | Orari | Disponibile a turni e sabato, purché non di notte. |
+| 50 | Dimensione aziendale | Nessuna preferenza. |
+| 51 | Responsabilità future | Disponibile ad assumere responsabilità se avrà opportunità e competenze. |
+| 52 | Ruolo ideale | Figura ibrida tra applicativi, dati, automazione, IA e processi. |
+| 53 | Cosa evitare | Assistenza telefonica continua, ruoli senza autonomia/crescita, ambienti disorganizzati. |
+| 54 | Retribuzione iniziale inferiore | Disponibile a valutarla se esiste un percorso scritto con importi, scadenze e criteri precisi. |
+| 55 | Trasferte | Disponibile anche a 2 giorni con pernottamento. |
+| 56 | Power BI / BI | Autodidatta, alcune lezioni online e test; conoscenza introduttiva. |
+| 57 | Python | Situazione analoga a Power BI: introduttiva, lezioni/test, autonomia non dimostrata. |
+| 58 | Excel | Usa formule, pivot, filtri, gestione dati, formattazione, convalida, VBA, grafici e dashboard; Power Query molto meno. |
+| 59 | Autonomia Excel/VBA | Ritiene di poter costruire da zero un piccolo gestionale di magazzino, pur essendo un po’ arrugginito e avendo bisogno di tempi ragionevoli. |
+| 60 | SQL pratico | Ha impostato una query con JOIN, SUM e COUNT; mancavano GROUP BY e alcune correzioni sintattiche. |
+| 61 | Query complesse | Ritiene di poterle comprendere e modificare con strumenti per verificarle e tempo per concentrarsi. |
+| 62 | Priorità e stress | Prioritizza per impatto e blocco operativo, non per gerarchia o ordine di arrivo; comunica le urgenze agli altri richiedenti. Lavora meglio concentrato. |
+| 63 | Documentazione | Commenta il codice e prepara PDF funzionali con scopo, funzioni, pulsanti, schermate e tabelle; usa IA per migliorare sintassi, commenti e leggibilità del codice. |
+| 64 | Test e collaudo | Domanda posta; risposta ancora da raccogliere. |
+
+---
+
+# PARTE 10 – Regole per aggiornare e riutilizzare il dossier
+
+1. A ogni nuova domanda dell’intervista, aggiungere domanda e risposta nella cronologia.
+2. Aggiornare le sezioni tematiche solo quando emerge un’informazione nuova o una correzione.
+3. Non cancellare le risposte precedenti: se una risposta viene precisata, conservare la versione precedente come contesto o annotare la rettifica.
+4. Distinguere sempre:
+   - **Esperienza concreta:** attività svolta in un contesto reale.
+   - **Autonomia dichiarata:** capacità che l’utente ritiene di poter esercitare, ancora da verificare.
+   - **Conoscenza introduttiva:** lezioni, prove o esercizi iniziali.
+   - **Da verificare:** competenza per cui mancano esempi o prove sufficienti.
+5. Non inventare strumenti, responsabilità, risultati, metriche o livelli di competenza.
+6. Prima di iniziare la ricerca di offerte, completare e validare l’intervista, analizzare il CV e concordare la scheda professionale.
+7. Riutilizzare il dossier per CV, lettere, LinkedIn, colloqui e selezione delle offerte, adattando il linguaggio al ruolo senza alterare i fatti.
+
+**Fine della versione 1.0 – da aggiornare dopo la risposta alla domanda 64.**
