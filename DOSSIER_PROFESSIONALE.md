@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 66 completata, prossima domanda 67.
+**Stato:** intervista in corso; domanda 67 completata, prossima domanda 68.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -174,6 +174,13 @@ Valutazione provvisoria:
 - Ha lavorato su dati strutturati, anagrafiche, codifiche e processi gestionali.
 - Non attribuire amministrazione SQL Server o attività di migrazione server svolte autonomamente.
 
+## Estrazioni dati e gestione delle anomalie – domanda 67
+- Le estrazioni richieste venivano normalmente eseguite per ottenere dati lavorabili internamente o da fornire al cliente; l'attività ordinaria si limitava al recupero delle informazioni richieste.
+- Non svolgeva sistematicamente un controllo autonomo di qualità o un'analisi esplorativa dei dati per ogni estrazione.
+- Se, dopo la consegna, il collega richiedente rilevava dati mancanti o elementi anomali, iniziava un'indagine per comprenderne la causa.
+
+**Valutazione prudente:** esperienza concreta di estrazione dati a supporto di esigenze operative e del cliente; coinvolgimento nell'analisi di anomalie su segnalazione del collega. Non attribuire attività continuativa e autonoma di Data Quality, data profiling o analisi dei dati in assenza di ulteriori esempi.
+
 ## SQL
 - Esperienza lavorativa di estrazione dati, lettura e modifica di query, JOIN e gestione dati.
 - Conosce SELECT, WHERE e JOIN; ha utilizzato SQL in contesto gestionale.
@@ -334,6 +341,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 64 | Test e collaudo | Prima testa con valori corretti, poi introduce errori intenzionali, corregge i bug e ripete i test; infine coinvolge un collega per prove reali e validazione dell'usabilità e dell'efficacia operativa. |
 | 65 | Gestione delle modifiche | Esegue sempre una copia di sicurezza; valuta fattibilità, impatto e proporzionalità tra tempo di sviluppo e beneficio. Se la richiesta è sproporzionata propone alternative. Testa sempre su una copia/ambiente di test. |
 | 66 | Rilascio in produzione | Promuove a produzione la stessa versione già testata; conserva la precedente versione di produzione in una cartella storico. Prima del rilascio completa i test descritti in precedenza. |
+| 67 | Estrazioni e anomalie dati | Le estrazioni erano normalmente finalizzate a fornire dati lavorabili o destinati al cliente. Se dopo la consegna venivano segnalati dati mancanti o anomali, partiva un'indagine per individuarne la causa. |
 
 ---
 
@@ -351,4 +359,4 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 6. Prima di iniziare la ricerca di offerte, completare e validare l’intervista, analizzare il CV e concordare la scheda professionale.
 7. Riutilizzare il dossier per CV, lettere, LinkedIn, colloqui e selezione delle offerte, adattando il linguaggio al ruolo senza alterare i fatti.
 
-**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 66.**
+**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 67.**
