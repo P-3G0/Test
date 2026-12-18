@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 75 completata, prossima domanda 76. Manuale tecnico e file Excel/VBA del gestionale EDD/VVL ricevuti e analizzati staticamente; contributo personale ai componenti da precisare nella domanda 76.
+**Stato:** intervista in corso; domanda 76 completata, prossima domanda 77. Manuale tecnico e file Excel/VBA del gestionale ricevuti e analizzati staticamente; contributo personale dichiarato nella domanda 76.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -101,14 +101,14 @@ iva progressivamente la conoscenza.
 - Registrava in Excel la codifica implementata, la data e l'operatore.
 - In caso di errore Eni per mancata codifica, verificava automaticamente se nel sistema interno fosse presente la codifica associata al parametro corretto.
 - Il manuale operativo del sistema descrive un flusso più ampio di gestione EDD/VVL multiutente: importazione da Gmail e file EDD, controlli massivi, interrogazioni Oracle LW8PROD, gestione dei casi non risolti, sincronizzazione tramite Google Drive/Sheets, strumenti di ricerca CAS tramite PubChem e generazione di file per richieste a ENI e rigenerazione SDG.
-- Il manuale descrive inoltre controlli di esclusione, gestione dei casi da valutare e procedure di scrittura su Oracle con transazioni SQL e Commit/Rollback. Le principali funzionalità sono state riscontrate anche nel codice VBA (analisi statica); la responsabilità personale nello sviluppo di ciascuna funzione è ancora da approfondire.
+- Il manuale descrive inoltre controlli di esclusione, gestione dei casi da valutare e procedure di scrittura su Oracle con transazioni SQL e Commit/Rollback. Le principali funzionalità sono state riscontrate anche nel codice VBA (analisi statica); l'utente ha chiarito nella domanda 76 la responsabilità personale di ideazione, logica, progettazione e scrittura del codice, con supporto IA per le parti complesse e la revisione/documentazione.
 - L'applicativo era collegato a un foglio/database Excel con centinaia di codifiche cliente e al gestionale SQL.
 - Le codifiche erano registrate in Excel e caricate nel database del gestionale tramite SQL.
 - Il gestionale leggeva notifiche email di mancata codifica, le archiviava in un registro, verificava se fossero già state richieste o implementate e rispondeva in base all'esito.
 - Se una codifica era presente, il processo restituiva esito positivo; se mancava, veniva avviata la richiesta al cliente e la successiva implementazione. In caso di codifiche differenti per lo stesso componente, veniva svolta un'analisi per individuare quella corretta.
 - Prima il processo era manuale o non gestito.
 - Competenze trasferibili: individuazione di anomalie e duplicati, analisi delle cause, mapping codifiche, controllo e gestione dati, workflow automation, integrazione applicativa e analisi di processo.
-- Da approfondire: contributo personale all’architettura e ai singoli componenti, grado di autonomia nelle query, effettiva adozione e risultati quantitativi del gestionale.
+- Da approfondire: autonomia nelle singole integrazioni/query, effettiva adozione e risultati quantitativi del gestionale.
 
 ## 3. Automazione etichette per controlli strumentali
 - Problema: gli operatori scrivevano manualmente ogni giorno le etichette delle provette per i controlli strumentali.
@@ -254,9 +254,13 @@ L'analisi del codice VBA e della struttura del workbook ha riscontrato:
 
 **Limiti:** verifica statica, non collaudo funzionale o audit di sicurezza. Il codice lato servizi cloud non è incluso nell'analisi; la sincronizzazione e la reale gestione della concorrenza multiutente non sono state validate. Alcune descrizioni del manuale (es. asincronia della ricerca web) non corrispondono alla modalità sincrona riscontrata nelle chiamate VBA. Non sono stati verificati tempi di utilizzo, diffusione effettiva o risultati economici. Le evidenze dimostrano la complessità dell'applicativo, non ancora l'autonomia di scrittura di tutto il codice da parte dell'interessato.
 
-**Competenze professionali da valorizzare, previa conferma del contributo personale:** analisi funzionale dei processi, automazione operativa Excel/VBA, qualità e riconciliazione dei dati, integrazione applicativa SQL/HTTP, gestione delle eccezioni, interfacce operative, documentazione e collaudo.
+**Competenze professionali da valorizzare alla luce del contributo personale dichiarato (autonomia puntuale da verificare):** analisi funzionale dei processi, automazione operativa Excel/VBA, qualità e riconciliazione dei dati, integrazione applicativa SQL/HTTP, gestione delle eccezioni, interfacce operative, documentazione e collaudo.
 
-**Domanda 76 (da porre):** quale parte del gestionale è stata ideata, progettata, programmata, verificata e rilasciata personalmente dall'interessato? Quale parte è stata realizzata con l'aiuto dell'IA, da colleghi o da altri sistemi già disponibili?
+**Domanda 76 – Contributo personale, sviluppo assistito dall'IA e manutenibilità**
+
+**Risposta dell'interessato (consolidata):** dopo il passaggio di consegne dal precedente gestore, quando il processo era svolto manualmente, ha dedicato molto tempo alla realizzazione dell'applicativo. Dichiara di aver curato personalmente l'ideazione, la logica, la progettazione e la scrittura del codice. Ha utilizzato l'intelligenza artificiale come supporto per le parti più complesse del codice, la revisione e l'inserimento dei commenti. Data la complessità e delicatezza del progetto, ha scelto di investire nella documentazione e nella manutenibilità, con l'obiettivo di consentire a chi lo avrebbe ereditato di comprenderlo e mantenerlo autonomamente.
+
+**Valutazione:** responsabilità progettuale dichiarata e coerente con le evidenze tecniche riscontrate nell'applicativo. Si tratta di sviluppo assistito dall'IA, non di un'attribuzione indiscriminata della capacità di scrivere autonomamente ogni singola funzione. L'obiettivo di manutenibilità completa è un'intenzione dichiarata; non è stato verificato mediante collaudo di terzi. Il contributo alle specifiche integrazioni e i risultati quantitativi restano da precisare.
 
 ## Costruzione e riutilizzo delle query SQL – domanda 71
 L'utente utilizzava entrambe le modalità, scegliendo in base alla complessità dell'operazione:
@@ -473,6 +477,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 73 | Ricerca delle cause di duplicati e anomalie | Oltre a segnalare le anomalie, cercava, nei limiti delle proprie conoscenze, di capire da dove provenisse il problema. |
 | 74 | Codifiche duplicate e origine delle anomalie | Nel contesto Eni ha individuato centinaia di codifiche duplicate/incoerenti, con la stessa codifica associata ad analisi o composti diversi; le cause comprendevano trasferimenti o implementazioni passate e codifiche errate ricevute dal cliente. Da questa criticità ha sviluppato un gestionale Excel/VBA per implementazione e controllo codifiche. |
 | 75 | Controlli automatici e tracciabilità del gestionale codifiche | Excel/VBA interrogava il database; verificava la combinazione codifica Eni + codifica interna prima dell'inserimento, generava un alert per le combinazioni già presenti e procedeva se nuove, registrando codifica, data e operatore. In caso di mancata codifica Eni verificava la presenza della codifica interna per il parametro corretto. |
+| 76 | Contributo personale e IA | Ha ideato, progettato, definito la logica e scritto il codice; IA utilizzata per le parti più complesse, revisione e commenti. Dopo il passaggio di consegne da un processo manuale, ha investito molto tempo e ha perseguito la manutenibilità per i successori. |
 | 67 | Estrazioni e anomalie dati | Le estrazioni erano normalmente finalizzate a fornire dati lavorabili o destinati al cliente. Se dopo la consegna venivano segnalati dati mancanti o anomali, partiva un'indagine per individuarne la causa. |
 
 ---
@@ -491,4 +496,4 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 6. Prima di iniziare la ricerca di offerte, completare e validare l’intervista, analizzare il CV e concordare la scheda professionale.
 7. Riutilizzare il dossier per CV, lettere, LinkedIn, colloqui e selezione delle offerte, adattando il linguaggio al ruolo senza alterare i fatti.
 
-**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 75.**
+**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 76.**
