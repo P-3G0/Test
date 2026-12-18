@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 68 completata, prossima domanda 69.
+**Stato:** intervista in corso; domanda 69 completata, prossima domanda 70.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -173,6 +173,17 @@ Valutazione provvisoria:
 - Esperienza pratica nella progettazione di applicativi Access, tabelle, relazioni, maschere e VBA.
 - Ha lavorato su dati strutturati, anagrafiche, codifiche e processi gestionali.
 - Non attribuire amministrazione SQL Server o attività di migrazione server svolte autonomamente.
+
+## Interventi diretti sui dati – domanda 69
+L'utente conferma di aver effettuato direttamente interventi sui dati, tra cui:
+- modifica e correzione di record;
+- inserimento di dati mancanti;
+- eliminazione di duplicati;
+- aggiornamento di codifiche e anagrafiche.
+
+Per le modalità operative utilizzava sia query SQL sia la visualizzazione/interfaccia del gestionale. Sceglieva il metodo in base alla velocità e alla precisione richieste dall'operazione. Ha indicato in particolare l'uso di SQL per eliminare duplicati e aggiornare codifiche/anagrafiche, ma ha precisato che poteva eseguire le operazioni anche direttamente dall'interfaccia del gestionale.
+
+**Valutazione prudente:** esperienza operativa concreta di manutenzione e correzione dei dati tramite SQL e interfaccia applicativa. Non sono ancora precisati i tipi di query utilizzati, i permessi effettivi, le procedure di autorizzazione, l'uso di transazioni o le verifiche/backup prima delle modifiche dirette.
 
 ## Verifica delle anomalie nelle estrazioni – domanda 68
 Quando un collega segnalava dati mancanti o risultati anomali dopo un'estrazione, l'utente svolgeva verifiche per individuare l'origine del problema:
@@ -359,6 +370,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 66 | Rilascio in produzione | Promuove a produzione la stessa versione già testata; conserva la precedente versione di produzione in una cartella storico. Prima del rilascio completa i test descritti in precedenza. |
 | 67 | Estrazioni dati e anomalie | Le estrazioni servivano a fornire dati lavorabili ai colleghi o informazioni ai clienti. Si limitava normalmente al recupero richiesto; se il collega rilevava dati mancanti o anomalie dopo la consegna, partiva un'indagine sulle cause. |
 | 68 | Verifica delle anomalie | Controllava query SQL, tabelle di origine e coerenza con il gestionale; si confrontava con il richiedente per verificare possibili errori nella richiesta, configurazioni errate o dati mancanti a monte dal laboratorio. |
+| 69 | Interventi diretti sui dati | Modificava/correggeva record, inseriva dati mancanti, eliminava duplicati e aggiornava codifiche/anagrafiche. Usava sia SQL sia l'interfaccia del gestionale, scegliendo in base a velocità e precisione; ha indicato SQL in particolare per duplicati e aggiornamento di codifiche/anagrafiche. |
 | 67 | Estrazioni e anomalie dati | Le estrazioni erano normalmente finalizzate a fornire dati lavorabili o destinati al cliente. Se dopo la consegna venivano segnalati dati mancanti o anomali, partiva un'indagine per individuarne la causa. |
 
 ---
@@ -377,4 +389,4 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 6. Prima di iniziare la ricerca di offerte, completare e validare l’intervista, analizzare il CV e concordare la scheda professionale.
 7. Riutilizzare il dossier per CV, lettere, LinkedIn, colloqui e selezione delle offerte, adattando il linguaggio al ruolo senza alterare i fatti.
 
-**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 68.**
+**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 69.**
