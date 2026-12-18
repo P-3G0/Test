@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 72 completata, prossima domanda 73.
+**Stato:** intervista in corso; domanda 73 completata, prossima domanda 74.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -193,6 +193,10 @@ Per verificare i risultati delle query, l'utente adottava un metodo personale ba
 
 **Valutazione prudente:** esperienza pratica di controllo dei risultati delle estrazioni tramite Excel, con individuazione di duplicati e verifica attraverso conteggi e pulizia dei dati. Non è ancora chiaro se confrontasse sistematicamente il numero di record prima e dopo ogni JOIN, né se verificasse sempre la cardinalità delle relazioni direttamente nel database.
 
+## Ricerca delle cause di duplicati e anomalie nei dati – domanda 73
+Quando individuava duplicati o anomalie in Excel, l'utente non si limitava a segnalarli: cercava, nei limiti delle proprie conoscenze, di capire da dove provenisse il problema.
+
+**Valutazione prudente:** approccio pratico di analisi e troubleshooting dei dati, con tentativo di risalire all'origine dell'anomalia. Non sono ancora stati specificati esempi concreti delle cause individuate né l'eventuale uso di metodi strutturati di analisi delle cause radice; non attribuire quindi competenze formali di Data Quality o root cause analysis.
 
 ## Costruzione e riutilizzo delle query SQL – domanda 71
 L'utente utilizzava entrambe le modalità, scegliendo in base alla complessità dell'operazione:
@@ -406,6 +410,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 70 | Precauzioni prima delle modifiche SQL | Non interveniva mai alla cieca: prima eseguiva SELECT, poi UPDATE/DELETE mirati e controllava il dato dopo la modifica. Conservava una copia temporanea dei dati originali in Excel. Limitava gli interventi a record specifici, evitando modifiche o cancellazioni massive; si definisce junior nella scrittura SQL e nella manutenzione/controllo del DB. |
 | 71 | Costruzione e riutilizzo delle query SQL | Utilizzava sia query esistenti da adattare sia query costruite da zero. Individuava tabelle e campi comuni per gli eventuali JOIN, costruiva la query e salvava quelle utili per riutilizzarle in lavori successivi e velocizzare il lavoro. |
 | 72 | Verifica dei risultati delle query e dei JOIN | Esportava i risultati in Excel e svolgeva una pulizia dei dati, controllando eventuali duplicati con formattazione condizionale e conteggi. |
+| 73 | Ricerca delle cause di duplicati e anomalie | Oltre a segnalare le anomalie, cercava, nei limiti delle proprie conoscenze, di capire da dove provenisse il problema. |
 | 67 | Estrazioni e anomalie dati | Le estrazioni erano normalmente finalizzate a fornire dati lavorabili o destinati al cliente. Se dopo la consegna venivano segnalati dati mancanti o anomali, partiva un'indagine per individuarne la causa. |
 
 ---
@@ -424,4 +429,4 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 6. Prima di iniziare la ricerca di offerte, completare e validare l’intervista, analizzare il CV e concordare la scheda professionale.
 7. Riutilizzare il dossier per CV, lettere, LinkedIn, colloqui e selezione delle offerte, adattando il linguaggio al ruolo senza alterare i fatti.
 
-**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 72.**
+**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 73.**
