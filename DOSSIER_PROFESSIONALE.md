@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 77 completata, prossima domanda 78. Manuale tecnico e file Excel/VBA del gestionale ricevuti e analizzati staticamente; contributo personale dichiarato nella domanda 76.
+**Stato:** intervista in corso; domanda 78 completata, prossima domanda 79. Manuale tecnico e file Excel/VBA del gestionale ricevuti e analizzati staticamente; contributo personale dichiarato nella domanda 76.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -110,7 +110,8 @@ iva progressivamente la conoscenza.
 - Competenze trasferibili: individuazione di anomalie e duplicati, analisi delle cause, mapping codifiche, controllo e gestione dati, workflow automation, integrazione applicativa e analisi di processo.
 - Risultato operativo dichiarato (domanda 77): prima dell'automazione, la gestione manuale delle segnalazioni poteva occupare anche un'intera mattinata; dopo l'introduzione del gestionale, controlli ripetuti più volte al giorno tramite pochi click, con un impegno complessivo dichiarato di un'ora al giorno al massimo.
 - Evoluzione preventiva: ha implementato un controllo dei tracciati in fase di spedizione prima dell'invio al cliente, per intercettare e sistemare gli errori e rigenerare il tracciato corretto senza alterare i dati analitici originali, secondo quanto riferito.
-- Da approfondire: autonomia nelle singole integrazioni/query, effettiva adozione, condizioni del controllo preventivo e risultati quantitativi misurati (non ancora disponibili).
+- Adozione e continuità (domanda 78): inizialmente l'applicativo era utilizzato soltanto dall'interessato; prima delle dimissioni ha formato altri colleghi, ai quali ha trasferito la gestione del progetto. Secondo quanto riferito, sono loro a gestirlo attualmente. Numero di operatori e sedi non specificati.
+- Da approfondire: autonomia nelle singole integrazioni/query, condizioni del controllo preventivo, numero di operatori/sedi e risultati quantitativi misurati (non ancora disponibili).
 
 ## 3. Automazione etichette per controlli strumentali
 - Problema: gli operatori scrivevano manualmente ogni giorno le etichette delle provette per i controlli strumentali.
@@ -270,6 +271,11 @@ L'analisi del codice VBA e della struttura del workbook ha riscontrato:
 Ha inoltre descritto un'evoluzione del progetto: un controllo preventivo dei tracciati EDD in fase di spedizione, prima che arrivassero al cliente, che consentiva di intercettare gli errori, sistemarli e rigenerare il tracciato corretto senza alterare i dati originali.
 
 **Valore professionale:** riduzione del lavoro manuale ripetitivo, aumento della frequenza di controllo, passaggio dalla gestione reattiva delle anomalie alla prevenzione degli errori prima della consegna. L'entità del risparmio è una stima dichiarata, non misurata: non essendo indicata la durata esatta o la frequenza delle mattinate di lavoro, non si attribuiscono percentuali, ore annuali o altri KPI non confermati. L'effettiva riduzione degli errori in uscita e la procedura tecnica del controllo preventivo sono da approfondire.
+
+## Adozione e passaggio di consegne del gestionale – domanda 78
+**Risposta dell'interessato:** inizialmente era l'unico utilizzatore del gestionale. Prima delle dimissioni ha svolto formazione ad altri colleghi, che ora hanno in carico la gestione del progetto.
+
+**Valore professionale:** formazione operativa, trasferimento di conoscenze e responsabilità, attenzione alla continuità del progetto dopo il passaggio di consegne. L'adozione iniziale era individuale; numero di colleghi, sedi e grado di autonomia dei successori non sono stati precisati. La gestione successiva è riferita dall'interessato, non verificata indipendentemente.
 
 ## Costruzione e riutilizzo delle query SQL – domanda 71
 L'utente utilizzava entrambe le modalità, scegliendo in base alla complessità dell'operazione:
@@ -488,6 +494,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 75 | Controlli automatici e tracciabilità del gestionale codifiche | Excel/VBA interrogava il database; verificava la combinazione codifica Eni + codifica interna prima dell'inserimento, generava un alert per le combinazioni già presenti e procedeva se nuove, registrando codifica, data e operatore. In caso di mancata codifica Eni verificava la presenza della codifica interna per il parametro corretto. |
 | 76 | Contributo personale e IA | Ha ideato, progettato, definito la logica e scritto il codice; IA utilizzata per le parti più complesse, revisione e commenti. Dopo il passaggio di consegne da un processo manuale, ha investito molto tempo e ha perseguito la manutenibilità per i successori. |
 | 77 | Risparmio di tempo e prevenzione errori EDD | Prima anche un'intera mattinata per controlli manuali email per email e verifiche in Excel/gestionale; dopo controlli più volte al giorno tramite pochi click, fino a un'ora complessiva al giorno secondo la stima dichiarata. Evoluzione: controllo dei tracciati in spedizione, correzione prima della consegna e rigenerazione senza alterare i dati originali. |
+| 78 | Adozione, formazione e passaggio di consegne | Inizialmente unico utilizzatore; prima delle dimissioni ha formato altri colleghi, che attualmente gestiscono il progetto secondo quanto riferito. Numero di operatori e sedi non specificati. |
 | 67 | Estrazioni e anomalie dati | Le estrazioni erano normalmente finalizzate a fornire dati lavorabili o destinati al cliente. Se dopo la consegna venivano segnalati dati mancanti o anomali, partiva un'indagine per individuarne la causa. |
 
 ---
@@ -506,4 +513,4 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 6. Prima di iniziare la ricerca di offerte, completare e validare l’intervista, analizzare il CV e concordare la scheda professionale.
 7. Riutilizzare il dossier per CV, lettere, LinkedIn, colloqui e selezione delle offerte, adattando il linguaggio al ruolo senza alterare i fatti.
 
-**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 77.**
+**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 78.**
