@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 76 completata, prossima domanda 77. Manuale tecnico e file Excel/VBA del gestionale ricevuti e analizzati staticamente; contributo personale dichiarato nella domanda 76.
+**Stato:** intervista in corso; domanda 77 completata, prossima domanda 78. Manuale tecnico e file Excel/VBA del gestionale ricevuti e analizzati staticamente; contributo personale dichiarato nella domanda 76.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -108,7 +108,9 @@ iva progressivamente la conoscenza.
 - Se una codifica era presente, il processo restituiva esito positivo; se mancava, veniva avviata la richiesta al cliente e la successiva implementazione. In caso di codifiche differenti per lo stesso componente, veniva svolta un'analisi per individuare quella corretta.
 - Prima il processo era manuale o non gestito.
 - Competenze trasferibili: individuazione di anomalie e duplicati, analisi delle cause, mapping codifiche, controllo e gestione dati, workflow automation, integrazione applicativa e analisi di processo.
-- Da approfondire: autonomia nelle singole integrazioni/query, effettiva adozione e risultati quantitativi del gestionale.
+- Risultato operativo dichiarato (domanda 77): prima dell'automazione, la gestione manuale delle segnalazioni poteva occupare anche un'intera mattinata; dopo l'introduzione del gestionale, controlli ripetuti più volte al giorno tramite pochi click, con un impegno complessivo dichiarato di un'ora al giorno al massimo.
+- Evoluzione preventiva: ha implementato un controllo dei tracciati in fase di spedizione prima dell'invio al cliente, per intercettare e sistemare gli errori e rigenerare il tracciato corretto senza alterare i dati analitici originali, secondo quanto riferito.
+- Da approfondire: autonomia nelle singole integrazioni/query, effettiva adozione, condizioni del controllo preventivo e risultati quantitativi misurati (non ancora disponibili).
 
 ## 3. Automazione etichette per controlli strumentali
 - Problema: gli operatori scrivevano manualmente ogni giorno le etichette delle provette per i controlli strumentali.
@@ -260,7 +262,14 @@ L'analisi del codice VBA e della struttura del workbook ha riscontrato:
 
 **Risposta dell'interessato (consolidata):** dopo il passaggio di consegne dal precedente gestore, quando il processo era svolto manualmente, ha dedicato molto tempo alla realizzazione dell'applicativo. Dichiara di aver curato personalmente l'ideazione, la logica, la progettazione e la scrittura del codice. Ha utilizzato l'intelligenza artificiale come supporto per le parti più complesse del codice, la revisione e l'inserimento dei commenti. Data la complessità e delicatezza del progetto, ha scelto di investire nella documentazione e nella manutenibilità, con l'obiettivo di consentire a chi lo avrebbe ereditato di comprenderlo e mantenerlo autonomamente.
 
-**Valutazione:** responsabilità progettuale dichiarata e coerente con le evidenze tecniche riscontrate nell'applicativo. Si tratta di sviluppo assistito dall'IA, non di un'attribuzione indiscriminata della capacità di scrivere autonomamente ogni singola funzione. L'obiettivo di manutenibilità completa è un'intenzione dichiarata; non è stato verificato mediante collaudo di terzi. Il contributo alle specifiche integrazioni e i risultati quantitativi restano da precisare.
+**Valutazione:** responsabilità progettuale dichiarata e coerente con le evidenze tecniche riscontrate nell'applicativo. Si tratta di sviluppo assistito dall'IA, non di un'attribuzione indiscriminata della capacità di scrivere autonomamente ogni singola funzione. L'obiettivo di manutenibilità completa è un'intenzione dichiarata; non è stato verificato mediante collaudo di terzi. Il contributo alle specifiche integrazioni resta da precisare; la stima del risparmio di tempo e il controllo preventivo sono documentati nella domanda 77.
+
+## Benefici dell'automazione e controllo preventivo dei tracciati – domanda 77
+**Risposta dell'interessato:** prima dell'automazione poteva impiegare anche una mattinata per controllare tutte le segnalazioni, aprendo le email una per una, riportandole in Excel e verificando individualmente nel gestionale la presenza e la correttezza delle codifiche. Dopo l'introduzione dello strumento effettuava il controllo più volte al giorno con pochi click, per un totale massimo stimato di un'ora al giorno.
+
+Ha inoltre descritto un'evoluzione del progetto: un controllo preventivo dei tracciati EDD in fase di spedizione, prima che arrivassero al cliente, che consentiva di intercettare gli errori, sistemarli e rigenerare il tracciato corretto senza alterare i dati originali.
+
+**Valore professionale:** riduzione del lavoro manuale ripetitivo, aumento della frequenza di controllo, passaggio dalla gestione reattiva delle anomalie alla prevenzione degli errori prima della consegna. L'entità del risparmio è una stima dichiarata, non misurata: non essendo indicata la durata esatta o la frequenza delle mattinate di lavoro, non si attribuiscono percentuali, ore annuali o altri KPI non confermati. L'effettiva riduzione degli errori in uscita e la procedura tecnica del controllo preventivo sono da approfondire.
 
 ## Costruzione e riutilizzo delle query SQL – domanda 71
 L'utente utilizzava entrambe le modalità, scegliendo in base alla complessità dell'operazione:
@@ -478,6 +487,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 74 | Codifiche duplicate e origine delle anomalie | Nel contesto Eni ha individuato centinaia di codifiche duplicate/incoerenti, con la stessa codifica associata ad analisi o composti diversi; le cause comprendevano trasferimenti o implementazioni passate e codifiche errate ricevute dal cliente. Da questa criticità ha sviluppato un gestionale Excel/VBA per implementazione e controllo codifiche. |
 | 75 | Controlli automatici e tracciabilità del gestionale codifiche | Excel/VBA interrogava il database; verificava la combinazione codifica Eni + codifica interna prima dell'inserimento, generava un alert per le combinazioni già presenti e procedeva se nuove, registrando codifica, data e operatore. In caso di mancata codifica Eni verificava la presenza della codifica interna per il parametro corretto. |
 | 76 | Contributo personale e IA | Ha ideato, progettato, definito la logica e scritto il codice; IA utilizzata per le parti più complesse, revisione e commenti. Dopo il passaggio di consegne da un processo manuale, ha investito molto tempo e ha perseguito la manutenibilità per i successori. |
+| 77 | Risparmio di tempo e prevenzione errori EDD | Prima anche un'intera mattinata per controlli manuali email per email e verifiche in Excel/gestionale; dopo controlli più volte al giorno tramite pochi click, fino a un'ora complessiva al giorno secondo la stima dichiarata. Evoluzione: controllo dei tracciati in spedizione, correzione prima della consegna e rigenerazione senza alterare i dati originali. |
 | 67 | Estrazioni e anomalie dati | Le estrazioni erano normalmente finalizzate a fornire dati lavorabili o destinati al cliente. Se dopo la consegna venivano segnalati dati mancanti o anomali, partiva un'indagine per individuarne la causa. |
 
 ---
@@ -496,4 +506,4 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 6. Prima di iniziare la ricerca di offerte, completare e validare l’intervista, analizzare il CV e concordare la scheda professionale.
 7. Riutilizzare il dossier per CV, lettere, LinkedIn, colloqui e selezione delle offerte, adattando il linguaggio al ruolo senza alterare i fatti.
 
-**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 76.**
+**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 77.**
