@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 64 in attesa di risposta.
+**Stato:** intervista in corso; domanda 65 completata, prossima domanda 66.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -229,12 +229,20 @@ Valutazione provvisoria:
 - Ha chiesto all’IA di revisionare il codice per correggere la sintassi, aggiungere commenti e renderlo leggibile e comprensibile anche a chi avrebbe dovuto mantenerlo in futuro.
 - Questo dimostra attenzione alla documentazione funzionale e alla trasferibilità della conoscenza.
 
-## Collaudo applicativo – ancora da approfondire
-La domanda 64 è stata posta ma non ha ancora ricevuto risposta:
+## Collaudo applicativo – domanda 64
+La domanda 64 era:
 “Quando realizzi un'applicazione, come verifichi che funzioni correttamente prima di consegnarla? Provi anche inserimenti errati o dati mancanti, valori fuori dai limiti, operazioni ripetute, casi particolari e modifiche che potrebbero compromettere funzioni già funzionanti? Oppure ti concentri principalmente sui casi normali?”
 **Risposta raccolta:** prima esegue test con valori corretti per verificare che i comportamenti richiesti siano rispettati; successivamente introduce volutamente errori per controllare che vengano gestiti. Corregge gli eventuali bug e ripete i test. In una fase successiva affida l'applicazione a un collega per prove reali dal punto di vista dell'utente, verificando che architettura, logica ed esperienza d'uso siano chiare e coerenti con le aspettative e che lo strumento non faccia perdere più tempo rispetto al processo precedente. Cerca di realizzare soluzioni il più possibile user-friendly, nei limiti del possibile.
 
 **Valutazione prudente:** esperienza concreta di test funzionali, verifica della gestione degli errori, correzione iterativa dei bug e validazione con utenti reali (UAT informale). Non sono ancora dimostrati test automatici, test di regressione formalizzati o un processo QA strutturato.
+
+## Gestione delle modifiche – domanda 65
+- Prima di ogni intervento esegue sempre una copia di sicurezza, indipendentemente dal tipo di modifica.
+- Valuta preventivamente se la modifica è fattibile, quale impatto può avere e soprattutto se il tempo necessario per realizzarla è proporzionato alla richiesta e al beneficio atteso.
+- Non considera automaticamente ogni richiesta come da implementare: se la modifica appare sproporzionata rispetto al risultato, valuta se sia opportuno realizzarla e può proporre una strada alternativa per raggiungere l'obiettivo dell'utente.
+- Esegue i test sempre su una copia/ambiente di test, non direttamente sulla versione funzionante.
+
+**Valutazione prudente:** esperienza concreta di backup preventivo, valutazione di fattibilità e impatto, attenzione al rapporto costo-beneficio e separazione tra test e versione operativa. Mostra capacità di mettere in discussione la richiesta iniziale e proporre alternative orientate al risultato. Non sono ancora specificati strumenti di versionamento, modalità di rollback, analisi formale delle dipendenze o gestione strutturata delle release.
 
 ---
 
@@ -317,6 +325,7 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 | 62 | Priorità e stress | Prioritizza per impatto e blocco operativo, non per gerarchia o ordine di arrivo; comunica le urgenze agli altri richiedenti. Lavora meglio concentrato. |
 | 63 | Documentazione | Commenta il codice e prepara PDF funzionali con scopo, funzioni, pulsanti, schermate e tabelle; usa IA per migliorare sintassi, commenti e leggibilità del codice. |
 | 64 | Test e collaudo | Prima testa con valori corretti, poi introduce errori intenzionali, corregge i bug e ripete i test; infine coinvolge un collega per prove reali e validazione dell'usabilità e dell'efficacia operativa. |
+| 65 | Gestione delle modifiche | Esegue sempre una copia di sicurezza; valuta fattibilità, impatto e proporzionalità tra tempo di sviluppo e beneficio. Se la richiesta è sproporzionata propone alternative. Testa sempre su una copia/ambiente di test. |
 
 ---
 
@@ -334,4 +343,4 @@ Le domande sono riportate in forma sintetica, preservando il contenuto delle ris
 6. Prima di iniziare la ricerca di offerte, completare e validare l’intervista, analizzare il CV e concordare la scheda professionale.
 7. Riutilizzare il dossier per CV, lettere, LinkedIn, colloqui e selezione delle offerte, adattando il linguaggio al ruolo senza alterare i fatti.
 
-**Fine della versione 1.0 – da aggiornare dopo la risposta alla domanda 64.**
+**Fine della versione 1.0 – intervista in corso; ultima risposta registrata: domanda 65.**
