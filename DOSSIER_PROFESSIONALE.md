@@ -1,7 +1,7 @@
 # Dossier professionale – Intervista e risposte
 **Documento master aggiornabile – versione 1.0**  
 **Data aggiornamento:** 18 dicembre 2026  
-**Stato:** intervista in corso; domanda 75 completata, prossima domanda 76.
+**Stato:** intervista in corso; domanda 75 completata, prossima domanda 76. Manuale tecnico del gestionale EDD/VVL ricevuto e analizzato; codice sorgente non ancora esaminato.
 
 ## Scopo del documento
 Questo dossier raccoglie le informazioni emerse nell’intervista professionale, mantenendo separate:
@@ -100,6 +100,8 @@ iva progressivamente la conoscenza.
 - Prima di una nuova implementazione controllava se esistesse già la combinazione codifica Eni + codifica interna: in caso positivo generava un alert e richiedeva una verifica manuale; in caso negativo procedeva con l'implementazione.
 - Registrava in Excel la codifica implementata, la data e l'operatore.
 - In caso di errore Eni per mancata codifica, verificava automaticamente se nel sistema interno fosse presente la codifica associata al parametro corretto.
+- Il manuale operativo del sistema descrive un flusso più ampio di gestione EDD/VVL multiutente: importazione da Gmail e file EDD, controlli massivi, interrogazioni Oracle LW8PROD, gestione dei casi non risolti, sincronizzazione tramite Google Drive/Sheets, strumenti di ricerca CAS tramite PubChem e generazione di file per richieste a ENI e rigenerazione SDG.
+- Il manuale descrive inoltre controlli di esclusione, gestione dei casi da valutare e procedure di scrittura su Oracle con transazioni SQL e Commit/Rollback. La responsabilità personale nello sviluppo di ciascuna funzione e i dettagli implementativi sono da verificare sul codice.
 - L'applicativo era collegato a un foglio/database Excel con centinaia di codifiche cliente e al gestionale SQL.
 - Le codifiche erano registrate in Excel e caricate nel database del gestionale tramite SQL.
 - Il gestionale leggeva notifiche email di mancata codifica, le archiviava in un registro, verificava se fossero già state richieste o implementate e rispondeva in base all'esito.
@@ -225,7 +227,17 @@ Il gestionale Excel/VBA interrogava il database del gestionale aziendale e resti
    - In presenza di un errore di mancata codifica, il programma verificava automaticamente se nel sistema interno esistesse la codifica per il parametro corretto.
    - I risultati dell'interrogazione venivano riportati in Excel per agevolare la verifica.
 
-**Valutazione prudente:** esperienza concreta nell'automazione di controlli di coerenza tra codifiche esterne e interne, nell'interrogazione di un database tramite un applicativo Excel/VBA e nella tracciabilità delle implementazioni tramite registrazione di data e operatore. Il processo combinava controlli automatici e verifica manuale dei casi segnalati. Il codice e/o la guida dell'applicativo sono da esaminare per ricostruire nel dettaglio query, regole, controlli aggiuntivi e responsabilità tecniche effettive.
+**Approfondimento documentale:** nel manuale operativo fornito dall'utente, intitolato "Manuale Gestione Errori EDD ENI – Sistema Centralizzato di Gestione VVL ed Errori EDD ENI" (versione 1.0, 25 giugno 2026), il sistema è descritto come applicazione Excel/VBA multiutente integrata con database Oracle LW8PROD, Google Drive/Sheets e Gmail. Il manuale documenta inoltre:
+- importazione delle segnalazioni EDD da email Gmail e da file;
+- confronto massivo con le VVL e trasferimento dei casi non risolti al foglio di lavoro dell'operatore;
+- interrogazioni Oracle per recuperare descrizioni, formule, sinonimi e struttura analitica di progetti;
+- controlli e aggiornamenti dei CAS, anche tramite API PubChem;
+- gestione dei casi dubbi, delle richieste al cliente e delle codifiche da implementare;
+- sincronizzazione PUSH/PULL tra utenti;
+- generazione di file per SDG da rigenerare e richieste verso ENI;
+- procedure SQL che il manuale descrive come transazionali, con Commit/Rollback, oltre a funzioni di esclusione dei codici d'errore.
+  
+**Valutazione prudente:** il manuale documenta un processo applicativo articolato di gestione delle segnalazioni, riconciliazione delle codifiche, interrogazione del database, gestione delle eccezioni e coordinamento multiutente. Le funzionalità sono descritte nel manuale, ma prima di attribuire al candidato la progettazione o lo sviluppo di ogni singolo componente occorre verificare il suo contributo personale, il codice VBA/SQL/Apps Script e le parti fornite da sistemi o servizi esterni. Il codice sorgente e le eventuali sezioni mancanti del manuale sono ancora da esaminare.
 
 ## Costruzione e riutilizzo delle query SQL – domanda 71
 L'utente utilizzava entrambe le modalità, scegliendo in base alla complessità dell'operazione:
